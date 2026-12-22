@@ -1,5 +1,6 @@
 site_name: LLM Mentor
 site_description: 大模型、Agent、RAG 与工作流学习笔记
+site_url: https://barry-eng.github.io/llm-mentor-/
 
 docs_dir: LLMMentor
 
