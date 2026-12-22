@@ -1,26 +1,669 @@
 site_name: LLM Mentor
 site_description: 大模型、Agent、RAG 与工作流学习笔记
 site_url: https://barry-eng.github.io/llm-mentor-/
-
 docs_dir: LLMMentor
-
 theme:
   name: material
   language: zh
   features:
-    - navigation.sections
-    - navigation.top
-    - search.highlight
-    - content.code.copy
-
+  - navigation.sections
+  - navigation.top
+  - search.highlight
+  - content.code.copy
 plugins:
-  - search
-
+- search
 markdown_extensions:
-  - admonition
-  - attr_list
-  - pymdownx.highlight
-  - pymdownx.superfences
-  - pymdownx.tasklist
-  - toc:
-      permalink: true
+- admonition
+- attr_list
+- pymdownx.highlight
+- pymdownx.superfences
+- pymdownx.tasklist
+- toc:
+    permalink: true
+nav:
+- LLM Mentor: index.md
+- 01-更新记录:
+  - 01-更新记录: 01-更新记录 348e969f2bd580f3b6bfd851a99a35f4.md
+  - 更新记录: 01-更新记录/更新记录 348e969f2bd580a38b58cf9b62dd56a9.md
+  - 更新记录V1: 01-更新记录/更新记录V1 3c7e969f2bd5801394feeb8003bd8c5e.md
+  - 更新记录v1 1: 01-更新记录/更新记录V1/更新记录v1 1.md
+  - 更新记录v1: 01-更新记录/更新记录V1/更新记录v1.md
+- 02-学前必看:
+  - 02-学前必看: 02-学前必看 348e969f2bd58088b444c7dccb95c364.md
+  - ✅课程介绍: 02-学前必看/✅课程介绍 348e969f2bd58029853ade2861cefbf8.md
+  - ✅重要说明！！！！: 02-学前必看/✅重要说明！！！！ 348e969f2bd580a4b430d1b069ac79c4.md
+  - ✅【重要】如何查看视频: 02-学前必看/✅【重要】如何查看视频 348e969f2bd580acb1b6e87d56a7042a.md
+  - ✅【重要】代码如何下载？: 02-学前必看/✅【重要】代码如何下载？ 348e969f2bd580d3a2bbe47d8adecd08.md
+  - ✅【重要】课程交流群！必加！！！: 02-学前必看/✅【重要】课程交流群！必加！！！ 348e969f2bd580d58d81cbb0d0506e2d.md
+  - ✅【重要】课程如何答疑？: 02-学前必看/✅【重要】课程如何答疑？ 348e969f2bd5806eb394de5e75c75ac5.md
+- 03-代码介绍&应用启动:
+  - 03-代码介绍&应用启动: 03-代码介绍&应用启动 348e969f2bd58040ad78c08b46b10679.md
+  - ✅代码目录结构: 03-代码介绍&应用启动/✅代码目录结构 348e969f2bd580c59cbec57bf3300375.md
+  - ✅应用如何启动: 03-代码介绍&应用启动/✅应用如何启动 348e969f2bd580edba33db07a2b21414.md
+- 04-大模型开发概述:
+  - 04-大模型开发概述: 04-大模型开发概述 348e969f2bd5807aad25fe2641875960.md
+  - ✅行业趋势与岗位需求分析: 04-大模型开发概述/✅行业趋势与岗位需求分析 348e969f2bd580ffa346dfa75ce912c5.md
+  - ✅什么是大模型？: 04-大模型开发概述/✅什么是大模型？ 348e969f2bd58055adc1e103e72e7c70.md
+  - ✅大模型的工作原理？: 04-大模型开发概述/✅大模型的工作原理？ 348e969f2bd580a6ac7bd38a3be06f7a.md
+  - ✅Java 在大模型应用开发中的优势: 04-大模型开发概述/✅Java 在大模型应用开发中的优势 348e969f2bd5804c9ec7c650e6e9c74b.md
+  - ✅大模型应用开发常用的平台: 04-大模型开发概述/✅大模型应用开发常用的平台 348e969f2bd5806dbb2dd070891efce2.md
+  - ✅百炼介绍与基本使用: 04-大模型开发概述/✅百炼介绍与基本使用 348e969f2bd580a6886ae808b58f38bf.md
+  - ✅基于Ollama部署本地模型: 04-大模型开发概述/✅基于Ollama部署本地模型 348e969f2bd580648699c6c17afcaa4b.md
+  - ✅大模型的局限性以及常见解决方案: 04-大模型开发概述/✅大模型的局限性以及常见解决方案 348e969f2bd580739ee2e7fcca5f17df.md
+  - ✅LLM HelloWorld: 04-大模型开发概述/✅LLM HelloWorld 348e969f2bd580078effe394cc8f22d7.md
+- 05-提示词工程:
+  - 05-提示词工程: 05-提示词工程 348e969f2bd5801c87a7eaeb0c43adbf.md
+  - ✅什么是Prompt?: 05-提示词工程/✅什么是Prompt 348e969f2bd5809f9c3bd8959b4053d5.md
+  - ✅如何设计Prompt: 05-提示词工程/✅如何设计Prompt 348e969f2bd580ed88fdd8885ea59197.md
+  - ✅高阶Prompt优化方法: 05-提示词工程/✅高阶Prompt优化方法 348e969f2bd5802488c9d5879fc3dd29.md
+  - ✅结构化Prompt框架: 05-提示词工程/✅结构化Prompt框架 348e969f2bd5801f8ee3e61bb92fde48.md
+  - ✅Prompt评测方法: 05-提示词工程/✅Prompt评测方法 348e969f2bd5807392b0de2d7ef06053.md
+  - ✅nof1提示词工程案例: 05-提示词工程/✅nof1提示词工程案例 348e969f2bd5800f87e6deb49968d31a.md
+  - ✅理解 OpenAI API: 05-提示词工程/✅理解 OpenAI API 348e969f2bd58082aa13f753bdb08da3.md
+- 06-初探Spring AI:
+  - 06-初探Spring AI: 06-初探Spring AI 348e969f2bd580edbb8fe0126497ff18.md
+  - ✅Java中大模型调用的多种方式: 06-初探Spring AI/✅Java中大模型调用的多种方式 348e969f2bd5805783d1f7d0fd4d6ec2.md
+  - ✅基于SSE实现大模型流式输出: 06-初探Spring AI/✅基于SSE实现大模型流式输出 348e969f2bd58070a549d1dc0a3ea3dd.md
+  - ✅LLM应用开发框架：LangChain: 06-初探Spring AI/✅LLM应用开发框架：LangChain 348e969f2bd580bfa075ee31d3307d19.md
+  - ✅接入Spring AI 与Spring AI Alibaba: 06-初探Spring AI/✅接入Spring AI 与Spring AI Alibaba 348e969f2bd580d89770dcf854014761.md
+  - ✅开发必备的Spring AI核心概念: 06-初探Spring AI/✅开发必备的Spring AI核心概念 348e969f2bd58025a83be3f59691119e.md
+  - ✅Spring AI 核心特性：提示词工程: 06-初探Spring AI/✅Spring AI 核心特性：提示词工程 348e969f2bd58016b9a6cf52e557daa5.md
+  - ✅Spring AI 核心特性：流式输出: 06-初探Spring AI/✅Spring AI 核心特性：流式输出 348e969f2bd5801d8ec9d32e6499d7f0.md
+  - ✅Spring AI 核心特性：提示词模板管理: 06-初探Spring AI/✅Spring AI 核心特性：提示词模板管理 348e969f2bd580db91ddd0e5d54f3b3b.md
+  - ✅Spring AI 核心特性：结构化输出: 06-初探Spring AI/✅Spring AI 核心特性：结构化输出 348e969f2bd580f28591c8542c561aaf.md
+  - ✅Spring AI 核心特性：对话记忆: 06-初探Spring AI/✅Spring AI 核心特性：对话记忆 348e969f2bd580f2837cc11b4fb3f662.md
+  - ✅Spring AI 记忆管理技术：持久化记忆: 06-初探Spring AI/✅Spring AI 记忆管理技术：持久化记忆 348e969f2bd580fd8659f8147520b439.md
+  - ✅Spring AI 核心特性：Advisor: 06-初探Spring AI/✅Spring AI 核心特性：Advisor 348e969f2bd5801a9344f6d5f5b311c9.md
+  - ✅Spring AI 核心特性：调用本地模型: 06-初探Spring AI/✅Spring AI 核心特性：调用本地模型 348e969f2bd58074844edb89ea9e34db.md
+  - ✅Spring AI 2.0.0 更新了啥？: 06-初探Spring AI/✅Spring AI 2 0 0 更新了啥？ 413e969f2bd58050922ddc2dcae282c9.md
+- 07-LangChain4j:
+  - 07-LangChain4j: 07-LangChain4j 34fe969f2bd58089a4adcfa307a4faf0.md
+  - ✅初识LangChain4j: 07-LangChain4j/✅初识LangChain4j 34fe969f2bd580d1acb8c10a36de7631.md
+  - ✅LangChain4J低层次API使用: 07-LangChain4j/✅LangChain4J低层次API使用 34fe969f2bd58008be46f29306d0ba46.md
+  - ✅LangChain4J高层次API使用: 07-LangChain4j/✅LangChain4J高层次API使用 34fe969f2bd580008984e1316405990d.md
+  - ✅@AIService实现原理: 07-LangChain4j/✅@AIService实现原理 34fe969f2bd5808dbfb6fc98afceedcb.md
+  - ✅LangChain4J中实现持久化记忆: 07-LangChain4j/✅LangChain4J中实现持久化记忆 34fe969f2bd580d68fd3fa3cc8b00ace.md
+  - ✅Spring AI & Spring AI Alibaba & Langchain4j: 07-LangChain4j/✅Spring AI & Spring AI Alibaba & Langchain4j 34fe969f2bd5802b9e42d893688f9484.md
+- 08-Function Call:
+  - 08-Function Call: 08-Function Call 34fe969f2bd5807280c8fa0de8489c3b.md
+  - ✅什么是Function Call?: 08-Function Call/✅什么是Function Call 34fe969f2bd58095a470cd82a1e0771a.md
+  - ✅如何定义一个好的Function（Tool）？: 08-Function Call/✅如何定义一个好的Function（Tool）？ 34fe969f2bd5802e9d94ec0f28aa6c1a.md
+  - ✅使用Spring AI做Function Call: 08-Function Call/✅使用Spring AI做Function Call 34fe969f2bd58083b2c9c9e8e973abfe.md
+  - ✅Spring AI中的Tool Calling怎么实现的: 08-Function Call/✅Spring AI中的Tool Calling怎么实现的 34fe969f2bd580138b74eb98effcb49b.md
+  - ✅实战：仿PDD自动帮买家申请退款: 08-Function Call/✅实战：仿PDD自动帮买家申请退款 34fe969f2bd5805eae33edc6f3244ba3.md
+- 09-MCP:
+  - 09-MCP: 09-MCP 34fe969f2bd58062b2b6f263e2939937.md
+  - ✅什么是MCP？: 09-MCP/✅什么是MCP？ 34fe969f2bd5808a913df67853f0541f.md
+  - ✅深入理解MCP技术原理（上）: 09-MCP/✅深入理解MCP技术原理（上） 34fe969f2bd5808cbaafd461218aa6a7.md
+  - ✅深入理解MCP技术原理（中）: 09-MCP/✅深入理解MCP技术原理（中） 34fe969f2bd580d1ac7fffce69c80dd6.md
+  - ✅深入理解MCP技术原理（下）: 09-MCP/✅深入理解MCP技术原理（下） 34fe969f2bd5804db742e7322b0a9c3c.md
+  - ✅如何接入MCP Server？: 09-MCP/✅如何接入MCP Server？ 34fe969f2bd5809b8644d834513813ef.md
+  - ✅实战：使用Spring AI开发MCP Server: 09-MCP/✅实战：使用Spring AI开发MCP Server 34fe969f2bd58074b30de5bd141bee22.md
+  - ✅实战：使用Spring AI开发MCP Client: 09-MCP/✅实战：使用Spring AI开发MCP Client 3c7e969f2bd5802b8b95e2f8deb132d9.md
+  - ✅Spring AI MCP 调用实现原理: 09-MCP/✅Spring AI MCP 调用实现原理 351e969f2bd58036a291c28e5e2a7903.md
+  - ✅SSE MCP Server如何实现重连？: 09-MCP/✅SSE MCP Server如何实现重连？ 351e969f2bd580d4b9c3ceeb672b9a45.md
+  - ✅将 MCP 改造为 HTTPS: 09-MCP/✅将 MCP 改造为 HTTPS 351e969f2bd580a09d8cc98c83323c76.md
+  - ✅MCP 如何实现认证鉴权: 09-MCP/✅MCP 如何实现认证鉴权 351e969f2bd5804ca927ecaa71312261.md
+  - ✅神奇的 context-path: 09-MCP/✅神奇的 context-path 351e969f2bd58082947be0b7eb1e6e0f.md
+  - ✅MCP 调试工具: 09-MCP/✅MCP 调试工具 351e969f2bd580e489b5d6aee5a3f6da.md
+  - ✅如何跳过 MCP 的模型总结: 09-MCP/✅如何跳过 MCP 的模型总结 351e969f2bd580e3ae6ac0a195bf804c.md
+  - ✅如何实现 MCP 工具过滤: 09-MCP/✅如何实现 MCP 工具过滤 351e969f2bd580e5b62ff2ec277dd040.md
+  - ✅MCP与其他协议的区别: 09-MCP/✅MCP与其他协议的区别 351e969f2bd580f183c1fd23cd26c7a2.md
+- 10-RAG:
+  - 10-RAG: 10-RAG 351e969f2bd580649450cd134c2d704e.md
+  - ✅什么是RAG？: 10-RAG/✅什么是RAG？ 351e969f2bd5800b8a7edd67b992a251.md
+  - ✅深入理解RAG技术原理——索引构建: 10-RAG/✅深入理解RAG技术原理——索引构建 351e969f2bd580039b06e0779b2b8b4e.md
+  - ✅深入理解RAG技术原理——检索生成: 10-RAG/✅深入理解RAG技术原理——检索生成 351e969f2bd580da8effe39987e7f379.md
+  - ✅使用 LlamaIndex 构建一个简单的RAG系统: 10-RAG/✅使用 LlamaIndex 构建一个简单的RAG系统 351e969f2bd580e1a171c2885cf045f9.md
+  - ✅RAG的范式演进: 10-RAG/✅RAG的范式演进 351e969f2bd58082b782f8e259c77e02.md
+  - ✅文档预处理: 10-RAG/✅文档预处理 351e969f2bd58082b02deafaf65c6a3d.md
+  - ✅常见文档分片方式: 10-RAG/✅常见文档分片方式 351e969f2bd5802b814bdab1260e9281.md
+  - ✅文档分片的代码实现: 10-RAG/✅文档分片的代码实现 351e969f2bd58026a73acabca558cdf0.md
+  - ✅什么是父子分片？: 10-RAG/✅什么是父子分片？ 351e969f2bd5809fbe00d40105fc7e94.md
+  - ✅（选学）自定义支持父子分片的基于Markdown标题的分片器: 10-RAG/✅（选学）自定义支持父子分片的基于Markdown标题的分片器 351e969f2bd580299a25fafa0387a75f.md
+  - ✅（选学）自定义支持父子分片的基于Word标题的分片器: 10-RAG/✅（选学）自定义支持父子分片的基于Word标题的分片器 351e969f2bd580bab09aeb585964d3eb.md
+  - ✅向量模型&向量数据库&向量存储: 10-RAG/✅向量模型&向量数据库&向量存储 351e969f2bd580e9b00be96600fe5321.md
+  - ✅向量数据库如何选型？: 10-RAG/✅向量数据库如何选型？ 351e969f2bd5808ea68ff2d23571b2b8.md
+  - ✅如何使用离线向量模型: 10-RAG/✅如何使用离线向量模型 351e969f2bd580ca8ad7ee02a2da3032.md
+  - ✅相似度搜索的常见算法: 10-RAG/✅相似度搜索的常见算法 351e969f2bd5807abe2efda8544f106e.md
+  - ✅索引构建流程（ETL）总结与查缺补漏: 10-RAG/✅索引构建流程（ETL）总结与查缺补漏 351e969f2bd580b588c3dd21d31e959f.md
+  - ✅Spring AI 和 LangChain4J中文档处理功能对比: 10-RAG/✅Spring AI 和 LangChain4J中文档处理功能对比 351e969f2bd5800d8518dbb9d92d409c.md
+  - ✅检索增强生成: 10-RAG/✅检索增强生成 351e969f2bd580b2a610fa086c53de06.md
+  - ✅RAG优化技术：元数据过滤: 10-RAG/✅RAG优化技术：元数据过滤 351e969f2bd580748a0cf71ace81de98.md
+  - ✅RAG优化技术：问题改写: 10-RAG/✅RAG优化技术：问题改写 351e969f2bd5808d9d2bdaa0721b84b2.md
+  - ✅RAG优化技术：查询路由: 10-RAG/✅RAG优化技术：查询路由 351e969f2bd58026a0fecfafe16ebbc7.md
+  - ✅RAG优化技术：查询构造: 10-RAG/✅RAG优化技术：查询构造 351e969f2bd580a0bec6d49efa543d26.md
+  - ✅RAG优化技术：问题澄清: 10-RAG/✅RAG优化技术：问题澄清 351e969f2bd580bf93abc900c3c307f8.md
+  - ✅RAG优化技术：HyDE: 10-RAG/✅RAG优化技术：HyDE 351e969f2bd5800db3d0c515a8002d3d.md
+  - ✅RAG优化技术：混合检索: 10-RAG/✅RAG优化技术：混合检索 351e969f2bd58095acabcd6c4d0edf7e.md
+  - ✅RAG优化技术：重排序: 10-RAG/✅RAG优化技术：重排序 351e969f2bd58015a48bdfe375a6397f.md
+  - ✅RAG优化技术：Graph RAG: 10-RAG/✅RAG优化技术：Graph RAG 351e969f2bd5804eb60ddf2e878a3558.md
+  - ✅Spring AI中的Modular RAG支持: 10-RAG/✅Spring AI中的Modular RAG支持 351e969f2bd580c5b221f37b18a3716d.md
+  - ✅LangChain4J中的Modular RAG支持: 10-RAG/✅LangChain4J中的Modular RAG支持 351e969f2bd580728e16d3187c933921.md
+  - ✅基于LangChain4J实现简单的RAG检索: 10-RAG/✅基于LangChain4J实现简单的RAG检索 351e969f2bd5805a9c0aeb95d9cf9ff9.md
+  - ✅Spring AI 和 LangChain4J的模块化RAG功能对比: 10-RAG/✅Spring AI 和 LangChain4J的模块化RAG功能对比 351e969f2bd580cb8611e3f52756d76f.md
+  - ✅多模态RAG: 10-RAG/✅多模态RAG 351e969f2bd580a7b159da02701ffd23.md
+  - ✅实战：多模态RAG智能问答系统: 10-RAG/✅实战：多模态RAG智能问答系统 351e969f2bd580f9a1d6ecf9f53fb7f7.md
+  - ✅Agentic RAG: 10-RAG/✅Agentic RAG 3c7e969f2bd580caaabecfe62e9e95da.md
+  - ✅使用ElasticSearch做关键词检索: 10-RAG/✅RAG优化技术：混合检索/✅使用ElasticSearch做关键词检索 358e969f2bd5804b8df1e0d28976a495.md
+  - ✅（选学）PostgresMlEmbeddingModel: 10-RAG/✅向量模型&向量数据库&向量存储/✅（选学）PostgresMlEmbeddingModel 351e969f2bd5802493c9cfb343cd8e54.md
+  - ✅MinIO接入: 10-RAG/✅实战：多模态RAG智能问答系统/✅MinIO接入 351e969f2bd580eba0bdfd3bef402c4d.md
+  - ✅多模态文档处理: 10-RAG/✅实战：多模态RAG智能问答系统/✅多模态文档处理 351e969f2bd580e29f80f3a6d50343be.md
+  - ✅检索增强生成: 10-RAG/✅实战：多模态RAG智能问答系统/✅检索增强生成 351e969f2bd58099bb6dd5de4fadee8a.md
+- 11-Agent:
+  - 11-Agent: 11-Agent 34fe969f2bd58056a63ecc9ab7e467da.md
+  - ✅什么是AI Agent？: 11-Agent/✅什么是AI Agent？ 352e969f2bd5808e905cdec68a3db95c.md
+  - ✅常用的Agent开发框架: 11-Agent/✅常用的Agent开发框架 352e969f2bd5800c98c1fd5d0953a064.md
+  - ✅Agent常用架构：ReAct Agent: 11-Agent/✅Agent常用架构：ReAct Agent 352e969f2bd580df8f16c50cf1156641.md
+  - ✅React Agent的实现方式？: 11-Agent/✅React Agent的实现方式？ 352e969f2bd580619ad9dd3e1c13563a.md
+  - ✅Alibaba-React Agent 初探: 11-Agent/✅Alibaba-React Agent 初探 352e969f2bd58077a723f0e0005e0d77.md
+  - ✅Alibaba-React Agent 核心组件: 11-Agent/✅Alibaba-React Agent 核心组件 3c7e969f2bd580fd9b1bf343171ecac7.md
+  - ✅如何给Agent增加持久化记忆: 11-Agent/✅如何给Agent增加持久化记忆 352e969f2bd580cca37ac50303863a35.md
+  - ✅深入理解 Alibaba-React Agent 原理: 11-Agent/✅深入理解 Alibaba-React Agent 原理 352e969f2bd580fe99d9c8e05cb14945.md
+  - ✅Agent常用架构：Plan and Execute Agent: 11-Agent/✅Agent常用架构：Plan and Execute Agent 352e969f2bd58069bb56e4153bdcedb3.md
+  - ✅Agent常用架构：ReWOO&LLMCompiler（选学）: 11-Agent/✅Agent常用架构：ReWOO&LLMCompiler（选学） 352e969f2bd58099bab9fc3f0f41d8e9.md
+  - ✅Agent常用架构：Reflection Agent: 11-Agent/✅Agent常用架构：Reflection Agent 352e969f2bd580cb902efa5621d806c7.md
+  - ✅Agent常用架构：Human in the Loop: 11-Agent/✅Agent常用架构：Human in the Loop 352e969f2bd5800b84f7cef555df6f9d.md
+  - ✅Agent常用架构：Multi Agent: 11-Agent/✅Agent常用架构：Multi Agent 352e969f2bd580b3a326da1e0defe023.md
+  - ✅使用AutoGen 构建一个代码生成器: 11-Agent/✅使用AutoGen 构建一个代码生成器 352e969f2bd58075a9effe2531787f22.md
+  - ✅Spring AI Alibaba中的多智能体支持: 11-Agent/✅Spring AI Alibaba中的多智能体支持 352e969f2bd580b9a3f4fc4e431de3b2.md
+  - ✅多智能体协议——A2A: 11-Agent/✅多智能体协议——A2A 352e969f2bd5806a8ddbc66863bf3af6.md
+  - ✅实战一：手搓 ReactAgent（非流式）: 11-Agent/✅实战一：手搓 ReactAgent（非流式） 352e969f2bd580e2a9dfeb7c5a540fb8.md
+  - ✅实战一：手搓 ReactAgent（流式）: 11-Agent/✅实战一：手搓 ReactAgent（流式） 352e969f2bd58052bcaddd415cb6ea4a.md
+  - ✅ReAct Agent 流式输出后续问题: 11-Agent/✅ReAct Agent 流式输出后续问题 352e969f2bd58022be16fa65ab187bc0.md
+  - ✅实战二：手搓 ReflectionAgent: 11-Agent/✅实战二：手搓 ReflectionAgent 352e969f2bd580a39949c6f55a43848a.md
+  - ✅实战三：手搓 PlanExecuteAgent（上）: 11-Agent/✅实战三：手搓 PlanExecuteAgent（上） 352e969f2bd580079809de12c5224138.md
+  - ✅实战三：手搓 PlanExecuteAgent（下）: 11-Agent/✅实战三：手搓 PlanExecuteAgent（下） 352e969f2bd58065845cd33d5c159d27.md
+  - ✅实战四：手搓 Human in the Loop: 11-Agent/✅实战四：手搓 Human in the Loop 352e969f2bd58089aa69ccaa30560bcd.md
+  - ✅AI Agent落地的常见误区: 11-Agent/✅AI Agent落地的常见误区 413e969f2bd5809c89eff36437ab6ee6.md
+- 12-Workflow:
+  - 12-Workflow: 12-Workflow 352e969f2bd580c793aaed0112b15283.md
+  - ✅初识Ai Workflow: 12-Workflow/✅初识Ai Workflow 352e969f2bd5804a9b70f582e2782e04.md
+  - ✅使用 LangGraph 构建一个Ai Workflow: 12-Workflow/✅使用 LangGraph 构建一个Ai Workflow 352e969f2bd58003b6ebe4aebe3781a5.md
+  - ✅Workflow VS Agent: 12-Workflow/✅Workflow VS Agent 352e969f2bd580e68a20c198e1022ae7.md
+  - ✅本地部署Dify做工作流搭建: 12-Workflow/✅本地部署Dify做工作流搭建 352e969f2bd580aa8c26c3143bf91791.md
+  - ✅工作流平台（Dify为例）中的常用组件: 12-Workflow/✅工作流平台（Dify为例）中的常用组件 352e969f2bd580edb47cce9effe46543.md
+  - ✅基于Dify实现Ai Workflow: 12-Workflow/✅基于Dify实现Ai Workflow 352e969f2bd580c69426f70fc26e816b.md
+  - ✅Dify进阶：RAG的使用: 12-Workflow/✅Dify进阶：RAG的使用 352e969f2bd5802e9ec8e328e2f2d0b6.md
+  - ✅Dify进阶：MCP的使用: 12-Workflow/✅Dify进阶：MCP的使用 352e969f2bd5801d88c6c5551585a3a8.md
+  - ✅Dify进阶：插件开发: 12-Workflow/✅Dify进阶：插件开发 352e969f2bd580d18274f4b8d0becefb.md
+  - ✅Dify进阶：API调用: 12-Workflow/✅Dify进阶：API调用 352e969f2bd58035b89fde05aed1cd28.md
+  - ✅什么是n8n？: 12-Workflow/✅什么是n8n？ 352e969f2bd580faa9d5cf30c5203b01.md
+  - ✅Dify & N8N & Coze & FastGPT对比: 12-Workflow/✅Dify & N8N & Coze & FastGPT对比 352e969f2bd5803682b7c7e375da7e03.md
+  - ✅Agentic Workflow: 12-Workflow/✅Agentic Workflow 352e969f2bd5805a8306dae38c8d990a.md
+  - ✅使用LangGraph实现一个Agentic Workflow: 12-Workflow/✅使用LangGraph实现一个Agentic Workflow 352e969f2bd580b4b99ac95370eec883.md
+  - ✅Spring AI Alibaba Graph的使用: 12-Workflow/✅Spring AI Alibaba Graph的使用 352e969f2bd580a7ba95d7fcb1df0405.md
+  - ✅Agent、AI Workflow、Agentic Workflow傻傻分不清楚？: 12-Workflow/✅Agent、AI Workflow、Agentic Workflow傻傻分不清楚？ 352e969f2bd5803e9785f68eb6c9ffcc.md
+  - ✅工作流实战：舆情分析助手: 12-Workflow/✅工作流实战：舆情分析助手 352e969f2bd58044b345ee6380255818.md
+  - ✅工作流实战：舆情分析助手——爬虫工具firecrawl介绍: 12-Workflow/✅工作流实战：舆情分析助手——爬虫工具firecrawl介绍 352e969f2bd580159fa6da8393d9e824.md
+  - ✅工作流实战：舆情分析助手——N8N配置firecrawl实现分页爬取: 12-Workflow/✅工作流实战：舆情分析助手——N8N配置firecrawl实现分页爬取 352e969f2bd580e585c4e320a15e1b3d.md
+  - ✅工作流实战：舆情分析助手——微博内容提取: 12-Workflow/✅工作流实战：舆情分析助手——微博内容提取 352e969f2bd580d9a08df66112e33ae8.md
+  - ✅工作流实战：舆情分析助手——LLM节点做舆情分析: 12-Workflow/✅工作流实战：舆情分析助手——LLM节点做舆情分析 352e969f2bd5801c992feef87e50e582.md
+  - ✅工作流实战：舆情分析助手——数据保存与更新: 12-Workflow/✅工作流实战：舆情分析助手——数据保存与更新 352e969f2bd580019ff7d70fdb86a4ad.md
+- 13-上下文工程:
+  - 13-上下文工程: 13-上下文工程 352e969f2bd580208b0bdd4b1d2d212e.md
+  - ✅什么是Context，和Memory、Prompt、Token之间的区别？: 13-上下文工程/✅什么是Context，和Memory、Prompt、Token之间的区别？ 352e969f2bd580819bbae3236fae4db8.md
+  - ✅上下文太长会带来什么问题？: 13-上下文工程/✅上下文太长会带来什么问题？ 352e969f2bd580249059edfb3188ea5c.md
+  - ✅什么是上下文工程？: 13-上下文工程/✅什么是上下文工程？ 352e969f2bd5802a92fbc504e9021449.md
+  - ✅实战：Manus的上下文工程实践: 13-上下文工程/✅实战：Manus的上下文工程实践 352e969f2bd5802abe62ed5975cd9dbc.md
+  - ✅什么是Harness Engineer？: 13-上下文工程/✅什么是Harness Engineer？ 352e969f2bd580da9f98ffdd4b16da26.md
+- 14-长期记忆:
+  - 14-长期记忆: 14-长期记忆 352e969f2bd5805497f6d2ec00952ca5.md
+  - ✅什么是长期记忆: 14-长期记忆/✅什么是长期记忆 352e969f2bd580a3b9d1efe967d504bc.md
+  - ✅长期记忆实现方案——Mem0: 14-长期记忆/✅长期记忆实现方案——Mem0 352e969f2bd580b09896ffb0b3c32706.md
+  - ✅Mem0的实现原理: 14-长期记忆/✅Mem0的实现原理 352e969f2bd58048ab24fac0d8157ae5.md
+  - ✅Spring AI Alibaba接入Mem0做长期记忆: 14-长期记忆/✅Spring AI Alibaba接入Mem0做长期记忆 352e969f2bd58059b480e3cd6ac46d86.md
+- 15-Harness&Loop Engineering:
+  - 15-Harness&Loop Engineering: 15-Harness&Loop Engineering 38fe969f2bd580f7bb06dc67cfc7da06.md
+  - ✅什么是Harness Engineering？: 15-Harness&Loop Engineering/✅什么是Harness Engineering？ 38fe969f2bd580578bbae53e68b2b3b9.md
+  - ✅以AI Coding为例说明Harness Engineering: 15-Harness&Loop Engineering/✅以AI Coding为例说明Harness Engineering 38fe969f2bd58127be8cd6bd7edbd84c.md
+  - ✅如何实现Harness Engineering: 15-Harness&Loop Engineering/✅如何实现Harness Engineering 38fe969f2bd5810cb254c877c9cb7cfd.md
+  - ✅什么是Loop Engineering: 15-Harness&Loop Engineering/✅什么是Loop Engineering 38fe969f2bd580e58e54d188ecb35832.md
+  - ✅Loop Engineering是不是新瓶装旧酒？: 15-Harness&Loop Engineering/✅Loop Engineering是不是新瓶装旧酒？ 38fe969f2bd580ada7d4d2b722049db3.md
+- 16-Skills:
+  - 16-Skills: 16-Skills 352e969f2bd580f789f0c82a8a9c8b1d.md
+  - ✅什么是Agent Skills，为什么需要他？: 16-Skills/✅什么是Agent Skills，为什么需要他？ 352e969f2bd580688bebda9816386a7b.md
+  - ✅Skill的渐进式披露: 16-Skills/✅Skill的渐进式披露 352e969f2bd5808e8100ef631adaeefe.md
+  - ✅Claude Code中如何使用Skills: 16-Skills/✅Claude Code中如何使用Skills 352e969f2bd58077a410dc48a4a776e2.md
+  - ✅实战：开发一个简历评估的Skill: 16-Skills/✅实战：开发一个简历评估的Skill 352e969f2bd5801f9ce4dc134796babe.md
+  - ✅简历评估Skills讲解: 16-Skills/✅简历评估Skills讲解 352e969f2bd580bda8ffe03b356bf8a7.md
+  - ✅一些好用的Skills推荐: 16-Skills/✅一些好用的Skills推荐 352e969f2bd5807c8a47cce12926b444.md
+  - ✅SpringAI中如何使用Skill？（Agent）: 16-Skills/✅SpringAI中如何使用Skill？（Agent） 352e969f2bd58073ba08cc37ba4425eb.md
+  - ✅SpringAI中如何使用Skill？（ChatClient）: 16-Skills/✅SpringAI中如何使用Skill？（ChatClient） 352e969f2bd58031bb96fdaee97fbd77.md
+  - ✅OpenCode（CC的开源版）中的Skills的实现原理: 16-Skills/✅OpenCode（CC的开源版）中的Skills的实现原理 352e969f2bd5806ebdf4dca7688baac0.md
+  - ✅Spring AI中Skill集成的实现原理: 16-Skills/✅Spring AI中Skill集成的实现原理 352e969f2bd5803a9b14eb7b7d8a77d3.md
+  - ✅Claude Code中的Skills实现原理: 16-Skills/✅Claude Code中的Skills实现原理 352e969f2bd580449deec747d77dc974.md
+  - ✅Agent Skills的安全问题: 16-Skills/✅Agent Skills的安全问题 352e969f2bd580bc8597f153fb9c0ce8.md
+  - ✅Hermes Agent的Skill自进化机制: 16-Skills/✅Hermes Agent的Skill自进化机制 352e969f2bd580e392a8f40626c7be11.md
+- 16-项目实战1（dodo-agent）:
+  - 16-项目实战1（dodo-agent）: 16-项目实战1（dodo-agent） 352e969f2bd580c6a2e6ddd550414cdc.md
+  - ✅整体架构与功能点介绍: 16-项目实战1（dodo-agent）/✅整体架构与功能点介绍 352e969f2bd58088bd62d68ac53e71bc.md
+  - ✅项目运行说明: 16-项目实战1（dodo-agent）/✅项目运行说明 352e969f2bd580ca9884dfc6fbcb7f40.md
+  - ✅智能对话：从需求分析到技术落地: 16-项目实战1（dodo-agent）/✅智能对话：从需求分析到技术落地 352e969f2bd58034873ad88708e2308f.md
+  - ✅流式控制与任务管理: 16-项目实战1（dodo-agent）/✅流式控制与任务管理 352e969f2bd58075ab5dc44ec770e1d6.md
+  - ✅流式响应的一些重要概念: 16-项目实战1（dodo-agent）/✅流式响应的一些重要概念 352e969f2bd58005a13cc41260a55761.md
+  - ✅文件问答助手如何实现？: 16-项目实战1（dodo-agent）/✅文件问答助手如何实现？ 352e969f2bd58032a1f1e7c9bcc99d21.md
+  - ✅大文件如何处理？: 16-项目实战1（dodo-agent）/✅大文件如何处理？ 352e969f2bd5806fb40afa78b47b7776.md
+  - ✅智能体生成PPT的几种方式: 16-项目实战1（dodo-agent）/✅智能体生成PPT的几种方式 352e969f2bd580dd9951f70435ae3825.md
+  - ✅模板填充 PPT 需求分析: 16-项目实战1（dodo-agent）/✅模板填充 PPT 需求分析 352e969f2bd580f8b7efecbdc4734969.md
+  - ✅PPT 生成智能体: 16-项目实战1（dodo-agent）/✅PPT 生成智能体 352e969f2bd5804ba156c83aed577edd.md
+  - ✅如何输出稳定的PPT？: 16-项目实战1（dodo-agent）/✅如何输出稳定的PPT？ 352e969f2bd58099b724cc797ff8adbf.md
+  - ✅用Python-PPTX渲染出PPT: 16-项目实战1（dodo-agent）/✅用Python-PPTX渲染出PPT 352e969f2bd58012b3e5ee3f304b3acf.md
+  - ✅PPT生成失败策略与断点恢复: 16-项目实战1（dodo-agent）/✅PPT生成失败策略与断点恢复 352e969f2bd5809fa64fd590acbe11d4.md
+  - ✅实现 DeepResearch（上）: 16-项目实战1（dodo-agent）/✅实现 DeepResearch（上） 352e969f2bd5808ebc53ee7fa7958479.md
+  - ✅实现 DeepResearch（下）: 16-项目实战1（dodo-agent）/✅实现 DeepResearch（下） 352e969f2bd580348b30f8fb1e697eb7.md
+  - ✅前端的一些相关工作: 16-项目实战1（dodo-agent）/✅前端的一些相关工作 352e969f2bd5808da3cbfd34013fbe7d.md
+  - ✅多实例Agent任务管理改造: 16-项目实战1（dodo-agent）/✅多实例Agent任务管理改造 352e969f2bd58058b7afc939b7a7fb76.md
+  - ✅Agent Skills到底是如何实现的？: 16-项目实战1（dodo-agent）/✅Agent Skills到底是如何实现的？ 3a2e969f2bd5801c8f44d033173b187f.md
+  - ✅智能体如何拥有操作系统的能力？: 16-项目实战1（dodo-agent）/✅智能体如何拥有操作系统的能力？ 3a2e969f2bd580118a5ee55e2bc3523d.md
+  - ✅spring-ai-agent-utils中的skills: 16-项目实战1（dodo-agent）/✅spring-ai-agent-utils中的skills 3a2e969f2bd58051bae7da8ba45ee758.md
+  - ✅Think模型与输出解析: 16-项目实战1（dodo-agent）/✅Think模型与输出解析 3a2e969f2bd580c890c9f047b353429b.md
+  - ✅分阶段流式输出: 16-项目实战1（dodo-agent）/✅分阶段流式输出 3a2e969f2bd5807da517e987df8db291.md
+  - ✅重写 PPTX Skill: 16-项目实战1（dodo-agent）/✅重写 PPTX Skill 3a2e969f2bd580ad96deedeabbdc95f7.md
+  - ✅上下文压缩：micro_compact: 16-项目实战1（dodo-agent）/✅上下文压缩：micro_compact 3a2e969f2bd580c6ae4de1e5149ecb41.md
+  - ✅上下文压缩：auto_compact: 16-项目实战1（dodo-agent）/✅上下文压缩：auto_compact 3a2e969f2bd5802bbb80c2d1b94f83d0.md
+- 17-AgentScope 1.0:
+  - 17-AgentScope 1.0: 17-AgentScope 1 0 38fe969f2bd580f9aa63ea982905be7c.md
+  - ✅AgentScope初探: 17-AgentScope 1 0/✅AgentScope初探 38fe969f2bd5809a8957f35714a1f775.md
+  - ✅AgentScope Java特性：流式输出、结构化输出、超时与重试、执行控制: 17-AgentScope 1 0/✅AgentScope Java特性：流式输出、结构化输出、超时与重试、执行控制 38fe969f2bd580bda44fe2096dba57de.md
+  - ✅AgentScope Java特性：多轮会话&会话持久化: 17-AgentScope 1 0/✅AgentScope Java特性：多轮会话&会话持久化 38fe969f2bd580deb868f3c91852bddc.md
+  - ✅AgentScope Java特性：长期记忆: 17-AgentScope 1 0/✅AgentScope Java特性：长期记忆 38fe969f2bd5803e9be4c7752f55f02f.md
+  - ✅AgentScope Java特性：智能上下文压缩: 17-AgentScope 1 0/✅AgentScope Java特性：智能上下文压缩 38fe969f2bd58057a4cecab352cf3e4b.md
+  - ✅实战：实现AgentScope的三层记忆体系: 17-AgentScope 1 0/✅实战：实现AgentScope的三层记忆体系 38fe969f2bd580fb9c00f27298bcee7b.md
+  - ✅AgentScope Java特性：Hook: 17-AgentScope 1 0/✅AgentScope Java特性：Hook 38fe969f2bd5806ab206f950d85a000a.md
+  - ✅AgentScope Java中ReactAgent的实现原理: 17-AgentScope 1 0/✅AgentScope Java中ReactAgent的实现原理 3a2e969f2bd5803d93afdc2701154bcd.md
+  - ✅AgentScope Java特性：工具集成: 17-AgentScope 1 0/✅AgentScope Java特性：工具集成 3a2e969f2bd580f4b994d84e6255b1b9.md
+  - ✅AgentScope Java特性：MCP接入: 17-AgentScope 1 0/✅AgentScope Java特性：MCP接入 3a2e969f2bd58005a687c4cf5b933e97.md
+  - ✅AgentScope Java特性：RAG: 17-AgentScope 1 0/✅AgentScope Java特性：RAG 3a2e969f2bd5801fa052fcd7fba5e19c.md
+  - ✅AgentScope Java进阶：Skill: 17-AgentScope 1 0/✅AgentScope Java进阶：Skill 3a2e969f2bd5805ba616c19afb086e10.md
+  - ✅AgentScope Java进阶：Human-in-the-Loop: 17-AgentScope 1 0/✅AgentScope Java进阶：Human-in-the-Loop 3a2e969f2bd58045beddf86441229cc6.md
+  - ✅AgentScope Java进阶：Plan-and-Execute: 17-AgentScope 1 0/✅AgentScope Java进阶：Plan-and-Execute 3a2e969f2bd5804ea9b9c6ea81dee5b7.md
+- 17-项目实战2（know-engine）:
+  - 17-项目实战2（know-engine）: 17-项目实战2（know-engine） 358e969f2bd580089e41ff022919a320.md
+  - ✅项目中用到的文件: 17-项目实战2（know-engine）/✅项目中用到的文件 3c7e969f2bd5804face2f74047281907.md
+  - ✅项目整体架构与核心功能: 17-项目实战2（know-engine）/✅项目整体架构与核心功能 3c7e969f2bd580e08836dd3af0e6bb17.md
+  - ✅项目亮点与设计原则: 17-项目实战2（know-engine）/✅项目亮点与设计原则 3c7e969f2bd5803b88c6d9e6391128b1.md
+  - ✅项目如何启动&快速开始: 17-项目实战2（know-engine）/✅项目如何启动&快速开始 3c7e969f2bd5803db18fd1ce26719297.md
+  - ✅技术选型: 17-项目实战2（know-engine）/✅技术选型 358e969f2bd58076bc29df879dd9222b.md
+  - ✅为什么不用Java解析PDF文档 ·: 17-项目实战2（know-engine）/✅为什么不用Java解析PDF文档 · 358e969f2bd5809d83b0ddbc917e41db.md
+  - ✅为什么选择MinerU解析文档？: 17-项目实战2（know-engine）/✅为什么选择MinerU解析文档？ 358e969f2bd580c4b13dd9e7a86794da.md
+  - ✅MinerU文档处理功能实现: 17-项目实战2（know-engine）/✅MinerU文档处理功能实现 358e969f2bd58042ab4fd04c1a82e80b.md
+  - ✅文档索引构建流程——文档上传: 17-项目实战2（know-engine）/✅文档索引构建流程——文档上传 358e969f2bd580c69536dfdeaccc9db7.md
+  - ✅在Java代码中把MinerU解析文档功能集成进来: 17-项目实战2（know-engine）/✅在Java代码中把MinerU解析文档功能集成进来 358e969f2bd580be9debfee5229999ac.md
+  - ✅解决MinerU解析无法获取图片的问题: 17-项目实战2（know-engine）/✅解决MinerU解析无法获取图片的问题 358e969f2bd5803f8b39dbadaed0d106.md
+  - ✅文档索引构建流程——文档切分: 17-项目实战2（know-engine）/✅文档索引构建流程——文档切分 358e969f2bd5803db1f1d31f395e7180.md
+  - ✅chunkSize和overlap设置成多少比较合适？: 17-项目实战2（know-engine）/✅chunkSize和overlap设置成多少比较合适？ 358e969f2bd5804aa91bef9b2eb7692a.md
+  - ✅接入ElasticSearch做向量存储: 17-项目实战2（know-engine）/✅接入ElasticSearch做向量存储 358e969f2bd580198246f7bb08c45b78.md
+  - ✅文档索引构建流程: 17-项目实战2（know-engine）/✅文档索引构建流程 358e969f2bd5806bb564f5ccb114999b.md
+  - ✅向量维度如何设置？: 17-项目实战2（know-engine）/✅向量维度如何设置？ 358e969f2bd5806b9400c88ef86f236c.md
+  - ✅文档预处理阶段全流程讲解（事件驱动）: 17-项目实战2（know-engine）/✅文档预处理阶段全流程讲解（事件驱动） 358e969f2bd58030a86bf719bc40ee63.md
+  - ✅XXL-JOB部署及用任务驱动文档处理流程: 17-项目实战2（know-engine）/✅XXL-JOB部署及用任务驱动文档处理流程 358e969f2bd580878645d3593df430c5.md
+  - ✅引入分布式锁解决文档处理的并发问题: 17-项目实战2（know-engine）/✅引入分布式锁解决文档处理的并发问题 358e969f2bd580c987a3d351b18e08fe.md
+  - ✅分段批量插入性能优化: 17-项目实战2（know-engine）/✅分段批量插入性能优化 358e969f2bd5807a9972c28012f9f25e.md
+  - ✅基于雪花算法生成唯一的chunkId: 17-项目实战2（know-engine）/✅基于雪花算法生成唯一的chunkId 358e969f2bd580e190a7f2084b87149f.md
+  - ✅Excel文件如何处理？: 17-项目实战2（know-engine）/✅Excel文件如何处理？ 358e969f2bd580dab8d9f8663a420b4e.md
+  - ✅项目中多种格式的文档处理？: 17-项目实战2（know-engine）/✅项目中多种格式的文档处理？ 358e969f2bd58097ac09ef488a120097.md
+  - ✅表格&图片被拆分到多个分块如何解决？: 17-项目实战2（know-engine）/✅表格&图片被拆分到多个分块如何解决？ 358e969f2bd580838258cdfd75d80b97.md
+  - ✅对话相关表结构设计: 17-项目实战2（know-engine）/✅对话相关表结构设计 358e969f2bd580b88446e64ba186ab12.md
+  - ✅虚拟线程+flash模型生成对话标题摘要: 17-项目实战2（know-engine）/✅虚拟线程+flash模型生成对话标题摘要 358e969f2bd5809fa9aede6cf600464d.md
+  - ✅意图识别如何实现？如何优化？: 17-项目实战2（know-engine）/✅意图识别如何实现？如何优化？ 358e969f2bd58042a0c5fa6b379b335f.md
+  - ✅项目中意图识别提示词的优化: 17-项目实战2（know-engine）/✅项目中意图识别提示词的优化 358e969f2bd580198b20f19f568000b8.md
+  - ✅LangChain4J中的RAG执行流程: 17-项目实战2（know-engine）/✅LangChain4J中的RAG执行流程 358e969f2bd5807db6aad78ea4e90595.md
+  - ✅如何针对用户的问题做重写？: 17-项目实战2（know-engine）/✅如何针对用户的问题做重写？ 358e969f2bd580aa86ddd37e993fb469.md
+  - ✅如何实现查询路由——检索器路由？: 17-项目实战2（know-engine）/✅如何实现查询路由——检索器路由？ 358e969f2bd58016b482ee35bd49b97b.md
+  - ✅混合检索如何实现？: 17-项目实战2（know-engine）/✅混合检索如何实现？ 358e969f2bd580f4a152feaa836fb95f.md
+  - ✅自定义基于ElasticSearch的向量检索器: 17-项目实战2（know-engine）/✅自定义基于ElasticSearch的向量检索器 358e969f2bd580cebf81c3ac938038dc.md
+  - ✅父子分段的切分和检索逻辑: 17-项目实战2（know-engine）/✅父子分段的切分和检索逻辑 358e969f2bd58083b160c93817103fb4.md
+  - ✅多级缓存实现chunk的快速检索: 17-项目实战2（know-engine）/✅多级缓存实现chunk的快速检索 358e969f2bd580bb9507c83a9c199d26.md
+  - ✅使用BGE-ReRanker针对检索结果做重排序: 17-项目实战2（know-engine）/✅使用BGE-ReRanker针对检索结果做重排序 358e969f2bd580afbac8f070f8e817e5.md
+  - ✅根据不同的意图实现定制化提示词（单轮对话中版本）: 17-项目实战2（know-engine）/✅根据不同的意图实现定制化提示词（单轮对话中版本） 358e969f2bd58055a9a4d1ca9cafccf6.md
+  - ✅项目中问题回答全流程: 17-项目实战2（know-engine）/✅项目中问题回答全流程 358e969f2bd58071b112e680caf0f364.md
+  - ✅如何把RAG的过程内容返回给用户: 17-项目实战2（know-engine）/✅如何把RAG的过程内容返回给用户 358e969f2bd580608f88e27bf9d0016e.md
+  - ✅如何把引用文档内容返回给用户？: 17-项目实战2（know-engine）/✅如何把引用文档内容返回给用户？ 358e969f2bd58025a43af0bc0b5ab9e3.md
+  - ✅将模型返回的对话内容，保存在数据库中: 17-项目实战2（know-engine）/✅将模型返回的对话内容，保存在数据库中 358e969f2bd580fe8866ecd97cb9b54d.md
+  - ✅Chunk的metadata怎么设计的？怎么用？: 17-项目实战2（know-engine）/✅Chunk的metadata怎么设计的？怎么用？ 358e969f2bd580f09517d9339dbfa234.md
+  - ✅如何解决模型json格式输出不稳定问题？: 17-项目实战2（know-engine）/✅如何解决模型json格式输出不稳定问题？ 358e969f2bd5807fb560ef0f8a5ceffa.md
+  - ✅基于langchain4j的多轮对话的实现: 17-项目实战2（know-engine）/✅基于langchain4j的多轮对话的实现 3a2e969f2bd5800d9b7af2f6256a400c.md
+  - ✅根据不同的意图实现定制化提示词（多轮对话版本）: 17-项目实战2（know-engine）/✅根据不同的意图实现定制化提示词（多轮对话版本） 3a2e969f2bd580fb863dd7daf4ee6515.md
+  - ✅问题重写支持多轮对话: 17-项目实战2（know-engine）/✅问题重写支持多轮对话 3a2e969f2bd5806da7a9c12dfba2d678.md
+  - ✅支持多轮对话后的问题重写踩坑与LLM对比: 17-项目实战2（know-engine）/✅支持多轮对话后的问题重写踩坑与LLM对比 3a2e969f2bd580fa9ff5f597e931d0fe.md
+  - ✅RAG问题澄清——对话卡片的实现: 17-项目实战2（know-engine）/✅RAG问题澄清——对话卡片的实现 3a2e969f2bd58019bb7cc88de972290c.md
+  - ✅支持图片的召回和渲染: 17-项目实战2（know-engine）/✅支持图片的召回和渲染 3a2e969f2bd5808f98d2d5a56760d87d.md
+  - ✅如何基于text2sql实现关系型数据查询?: 17-项目实战2（know-engine）/✅如何基于text2sql实现关系型数据查询 3a2e969f2bd58060a42ec94f15e56b4e.md
+  - ✅如何基于text2cypher实现图数据库的查询: 17-项目实战2（know-engine）/✅如何基于text2cypher实现图数据库的查询 3a2e969f2bd580e6a934d6ff7e597b37.md
+  - ✅文档如何做多版本管理？: 17-项目实战2（know-engine）/✅文档如何做多版本管理？ 3a2e969f2bd580318b7de344ab4c92db.md
+  - ✅文档如何实现不停机更新: 17-项目实战2（know-engine）/✅文档如何实现不停机更新 3a2e969f2bd5805e82e4df93a4596c46.md
+  - ✅钉钉机器人接入做客服答疑: 17-项目实战2（know-engine）/✅钉钉机器人接入做客服答疑 3a2e969f2bd580418b13f0886216ebf4.md
+  - ✅文档检索权限体系实现: 17-项目实战2（know-engine）/✅文档检索权限体系实现 3a2e969f2bd58048ac9cee16cc74e728.md
+  - ✅接入登录，实现用户级对话隔离: 17-项目实战2（know-engine）/✅接入登录，实现用户级对话隔离 3a2e969f2bd5801cba93dcfe3e8cdba3.md
+  - ✅解决路由错误导致问答失败问题: 17-项目实战2（know-engine）/✅解决路由错误导致问答失败问题 3a2e969f2bd58097b124dd31ee79855f.md
+  - ✅解决针对非向量检索导致重排序失败问题: 17-项目实战2（know-engine）/✅解决针对非向量检索导致重排序失败问题 3a2e969f2bd5804ca61eccb9e72744b6.md
+  - ✅问题缓存加速——缓存构建: 17-项目实战2（know-engine）/✅问题缓存加速——缓存构建 413e969f2bd58090bed2e3df16733aa6.md
+  - ✅问题缓存加速——缓存使用: 17-项目实战2（know-engine）/✅问题缓存加速——缓存使用 413e969f2bd580338937c597b9b90c6f.md
+  - ✅问题缓存加速——缓存失效: 17-项目实战2（know-engine）/✅问题缓存加速——缓存失效 413e969f2bd5807aaa12deeacd928076.md
+  - ✅如何基于回答更好的问题推荐？: 17-项目实战2（know-engine）/✅如何基于回答更好的问题推荐？ 3c7e969f2bd580679447e696c21d235a.md
+  - ✅为什么行程规划智能体要用Plan-and-Exucute？: 17-项目实战2（know-engine）/✅为什么行程规划智能体要用Plan-and-Exucute？ 3c7e969f2bd58007a37ac542d21efccb.md
+  - ✅行程规划智能体的功能介绍及开发: 17-项目实战2（know-engine）/✅行程规划智能体的功能介绍及开发 3c7e969f2bd580f7ba97c99bab66a59c.md
+  - MinerU_markdown_r7-product-manual-20250123_2028781865782407168: 17-项目实战2（know-engine）/✅分段批量插入性能优化/MinerU_markdown_r7-product-manual-20250123_2028781865782407168.md
+- 18-加餐:
+  - 18-加餐: 18-加餐 358e969f2bd580b397c3d99b28533a6e.md
+  - Langchain & LlamaIndex & LangGraph & AutoGen: 18-加餐/Langchain & LlamaIndex & LangGraph & AutoGen 358e969f2bd580af949ee508ddeb1f4f.md
+- 19-面试专用（通用）:
+  - 19-面试专用（通用）: 19-面试专用（通用） 358e969f2bd58074990bd23f91fdbdad.md
+  - 实习生面经（头部大厂）: 19-面试专用（通用）/实习生面经（头部大厂） 358e969f2bd580169f8afa8f3eb798b3.md
+  - 校招AI面经: 19-面试专用（通用）/校招AI面经 358e969f2bd5803fac8bcb8e75fc49fb.md
+  - 3年Agent面经: 19-面试专用（通用）/3年Agent面经 358e969f2bd5800693a0d24606dd07e7.md
+- 20-面试专用（dodo-agent）:
+  - 20-面试专用（dodo-agent）: 20-面试专用（dodo-agent） 358e969f2bd5809eb01deea616be14c5.md
+  - ✅简历模板——LLM应用开发岗（校招）: 20-面试专用（dodo-agent）/✅简历模板——LLM应用开发岗（校招） 358e969f2bd580559ce2e46344aebb44.md
+  - ✅简历模板——Java+大模型岗（社招）: 20-面试专用（dodo-agent）/✅简历模板——Java+大模型岗（社招） 358e969f2bd58078a92ce4f516bcaeb0.md
+  - ✅dodo Agent 面试通关指南: 20-面试专用（dodo-agent）/✅dodo Agent 面试通关指南 358e969f2bd5802b97dddafc5eb0f28c.md
+- 21-面试专用（know-engine）:
+  - 21-面试专用（know-engine）: 21-面试专用（know-engine） 358e969f2bd580c4bc53f382462a3937.md
+  - ✅简历模板——Java+大模型岗（通用）: 21-面试专用（know-engine）/✅简历模板——Java+大模型岗（通用） 3c7e969f2bd5800b8176f3d8c55a10ca.md
+  - ✅简历模板-基于RAG的企业知识库在线问答系统: 21-面试专用（know-engine）/✅简历模板-基于RAG的企业知识库在线问答系统 3c7e969f2bd5804198a7f6d78f6f1307.md
+  - ✅know-engine面试通关指南（更新中）: 21-面试专用（know-engine）/✅know-engine面试通关指南（更新中） 3c7e969f2bd58082a64ed431f75d8e3d.md
+  - ✅讲讲你的RAG项目遇到哪些技术难点，以及你是怎么解决的?: 21-面试专用（know-engine）/✅讲讲你的RAG项目遇到哪些技术难点，以及你是怎么解决的 3c7e969f2bd580d38785d419522c4e43.md
+  - ✅技术选型相关问题: 21-面试专用（know-engine）/✅技术选型相关问题 3c7e969f2bd5806a834dd402c2e777c2.md
+- AgentScope 2.0（更新中）:
+  - AgentScope 2.0（更新中）: AgentScope 2 0（更新中） 3c7e969f2bd58002a573cd8f779fb804.md
+  - ✅AgentScope Java 2.0中的HarnessAgent: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的HarnessAgent 3c7e969f2bd580f986d3cfc4bfd557bd.md
+  - ✅AgentScope Java 2.0中的Workspace: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的Workspace 413e969f2bd58006bd82e491af0bca2e.md
+  - ✅AgentScope Java 2.0中的记忆（单机）: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的记忆（单机） 413e969f2bd580e88ea2c38a99ca6f54.md
+  - ✅AgentScope Java 2.0中的Middleware: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的Middleware 413e969f2bd580d09175fb304a1ae696.md
+  - ✅AgentScope Java 2.0中的长期记忆: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的长期记忆 413e969f2bd580b6add4fd2f9e71291d.md
+  - ✅AgentScope Java 2.0中的持久化与多租户: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的持久化与多租户 413e969f2bd580ffb814d499a61717fc.md
+  - ✅AgentScope Java 2.0中的记忆（分布式）: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的记忆（分布式） 413e969f2bd580368654ee8a837b9f81.md
+  - ✅AgentScope Java 2.0中的上下文压缩: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的上下文压缩 413e969f2bd58007b36ed2bc87be9838.md
+  - ✅AgentScope Java 2.0中的Skill: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的Skill 413e969f2bd58054bfdbc4a98a0362fb.md
+  - ✅AgentScope Java 2.0中的Filesystem: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的Filesystem 413e969f2bd580b3ae20d569236b67ab.md
+  - ✅AgentScope Java 2.0中DistributedStore和StateStore: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中DistributedStore和StateStore 413e969f2bd580d98aa0c2dc0f93392d.md
+  - ✅AgentScope Java 2.0中的Sandbox: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的Sandbox 413e969f2bd580fbadccf8b17d75a380.md
+  - ✅AgentScope Java 2.0中的知识库: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的知识库 413e969f2bd5802cbe21e341609dbdab.md
+  - ✅AgentScope Java 2.0中的多智能体: AgentScope 2 0（更新中）/✅AgentScope Java 2 0中的多智能体 413e969f2bd5801abc24e4fe3ef7003f.md
+  - AgentScope Java 2.0中的Plan-and-Execute: AgentScope 2 0（更新中）/AgentScope Java 2 0中的Plan-and-Execute 413e969f2bd580348db1c386896b7674.md
+- Agent评测For DataAgent:
+  - Agent评测For DataAgent: Agent评测For DataAgent 413e969f2bd5803fbc1cedd44d65d331.md
+  - ✅BIRD评测：DataAgent如何做公开数据评测？: Agent评测For DataAgent/✅BIRD评测：DataAgent如何做公开数据评测？ 413e969f2bd580d0a46ae90392ba5b9f.md
+  - ✅BIRD评测：如何改造我们的DataAgent？: Agent评测For DataAgent/✅BIRD评测：如何改造我们的DataAgent？ 413e969f2bd5800f8131ed36b32259d9.md
+  - ✅BIRD评测：评测数据的Schema改造: Agent评测For DataAgent/✅BIRD评测：评测数据的Schema改造 413e969f2bd58028bb4bd73b1dbd6557.md
+  - ✅BIRD评测：执行验证工具: Agent评测For DataAgent/✅BIRD评测：执行验证工具 413e969f2bd58027a0e9f937bfe868b0.md
+  - ✅BIRD评测：如何跑一次完整的评测？: Agent评测For DataAgent/✅BIRD评测：如何跑一次完整的评测？ 413e969f2bd58055b37de5acfc1a2ead.md
+  - ✅BIRD评测：如何和BaseLine进行对比？: Agent评测For DataAgent/✅BIRD评测：如何和BaseLine进行对比？ 413e969f2bd580e9b072eaf6e33efbe7.md
+  - ✅Agent评测：Agent 评测为什么这么难？: Agent评测For DataAgent/✅Agent评测：Agent 评测为什么这么难？ 413e969f2bd580a9aa4cea7c9992db34.md
+  - ✅Agent评测：如何构建评测体系（Agent执行）: Agent评测For DataAgent/✅Agent评测：如何构建评测体系（Agent执行） 413e969f2bd580a59b70d1426ba8451f.md
+  - ✅Agent评测：如何构建评测体系（怎么评判）: Agent评测For DataAgent/✅Agent评测：如何构建评测体系（怎么评判） 413e969f2bd580588655d8fd369ccc9f.md
+  - ✅Agent评测：如何构建评测体系（问题定位）: Agent评测For DataAgent/✅Agent评测：如何构建评测体系（问题定位） 413e969f2bd580a3a820da9b92b5b27c.md
+  - ✅Agent评测实操：评测数据集的构建: Agent评测For DataAgent/✅Agent评测实操：评测数据集的构建 413e969f2bd580dc8955fc4cf19bd62d.md
+  - ✅Agent评测实操：LLM-as-Judge判分: Agent评测For DataAgent/✅Agent评测实操：LLM-as-Judge判分 413e969f2bd58028b244f64a8649335b.md
+  - ✅Agent评测实操：评分脚本运行与报告解读: Agent评测For DataAgent/✅Agent评测实操：评分脚本运行与报告解读 413e969f2bd580868741c6ab7a797403.md
+  - ✅Agent评测实操：问题诊断流程: Agent评测For DataAgent/✅Agent评测实操：问题诊断流程 413e969f2bd5806090f3e59ab6f99e9b.md
+  - ✅Agent评测实操：trace 查询工具: Agent评测For DataAgent/✅Agent评测实操：trace 查询工具 413e969f2bd580aabc68d49db63ad3e7.md
+  - ✅Agent评测实操：诊断运行: Agent评测For DataAgent/✅Agent评测实操：诊断运行 413e969f2bd580b794b2f3bc1efb72f1.md
+- Agent评测For Gogo:
+  - Agent评测For Gogo: Agent评测For Gogo 413e969f2bd580499c1fea9628076cfd.md
+  - ✅GogoAgent 评测方案设计: Agent评测For Gogo/✅GogoAgent 评测方案设计 413e969f2bd5802fbeffd15e5112f582.md
+- LangChain&LangGraph:
+  - LangChain&LangGraph: LangChain&LangGraph 413e969f2bd580b7bc49d283c8f7b9f4.md
+  - ✅LangChain & LlamaIndex & LangGraph & AutoGen & AgentScope: LangChain&LangGraph/✅LangChain & LlamaIndex & LangGraph & AutoGen & Ag 413e969f2bd580c697ffe2a9351cb078.md
+  - ✅LangChain——大模型调用: LangChain&LangGraph/✅LangChain——大模型调用 413e969f2bd580099aa4d1fc3a8e4bda.md
+  - ✅LangChain——LCEL 链式编排: LangChain&LangGraph/✅LangChain——LCEL 链式编排 413e969f2bd58011bfaddd0147fd3e7c.md
+  - ✅LangChain——对话记忆: LangChain&LangGraph/✅LangChain——对话记忆 413e969f2bd580889dc5d8fa1a4ad1a2.md
+  - ✅LangChain——RAG: LangChain&LangGraph/✅LangChain——RAG 413e969f2bd580bd8a22f241a2e2102e.md
+  - ✅LangChain——Agent: LangChain&LangGraph/✅LangChain——Agent 413e969f2bd580379f80c851728dd2f6.md
+  - ✅LangChain——多智能体: LangChain&LangGraph/✅LangChain——多智能体 413e969f2bd58099b22bc8d3b6dbb383.md
+  - ✅LangGraph——核心思想: LangChain&LangGraph/✅LangGraph——核心思想 413e969f2bd580d9a87bda57332800d7.md
+  - ✅LangGraph——Checkpointer: LangChain&LangGraph/✅LangGraph——Checkpointer 413e969f2bd580a282aad510c553a70c.md
+  - ✅LangGraph——Human-in-the-Loop: LangChain&LangGraph/✅LangGraph——Human-in-the-Loop 413e969f2bd580c09a1ff5b77f404520.md
+  - ✅LangGraph—— 构建一个Ai Workflow: LangChain&LangGraph/✅LangGraph—— 构建一个Ai Workflow 413e969f2bd580fa950cdf34ff5cc701.md
+  - ✅LangGraph——多智能体（Handoff）: LangChain&LangGraph/✅LangGraph——多智能体（Handoff） 413e969f2bd5804e97c4c5d3de78c667.md
+  - ✅LangGraph——多智能体（Router）: LangChain&LangGraph/✅LangGraph——多智能体（Router） 413e969f2bd580dca1f6f533845e2fff.md
+  - ✅LangGraph——构建Agentic Workflow: LangChain&LangGraph/✅LangGraph——构建Agentic Workflow 413e969f2bd5808093c3e36e016f4485.md
+  - ✅Spring AI Alibaba Graph的使用（选学）: LangChain&LangGraph/✅Spring AI Alibaba Graph的使用（选学） 413e969f2bd580a88d84cc9eaa213215.md
+  - ✅Deep Agents: LangChain&LangGraph/✅Deep Agents 413e969f2bd580d5af3fffe4e1fc0996.md
+  - 无标题: LangChain&LangGraph/无标题 413e969f2bd5802787f5e7f2f410b06a.md
+- LLM Wiki:
+  - LLM Wiki: LLM Wiki 3c7e969f2bd5801d80c2da10c942e7e4.md
+  - ✅什么是LLM Wiki？: LLM Wiki/✅什么是LLM Wiki？ 3c7e969f2bd580238a8ad84bc2b18b8a.md
+  - ✅Obsidian环境安装: LLM Wiki/✅Obsidian环境安装 3c7e969f2bd5808eb295ff086e9771be.md
+  - ✅如何构建LLM Wiki？: LLM Wiki/✅如何构建LLM Wiki？ 3c7e969f2bd5806cab21e1e26d6ce8dc.md
+  - ✅一次完整的wiki流程: LLM Wiki/✅一次完整的wiki流程 3c7e969f2bd580e88cc2f6034bbd2166.md
+  - ✅如何实现多模态回答: LLM Wiki/✅如何实现多模态回答 3c7e969f2bd580a4895dfc72b03aa18c.md
+  - ✅音视频文本的抓取: LLM Wiki/✅音视频文本的抓取 3c7e969f2bd580e69f82c1e0783f18e0.md
+- RAG评测（即将完结）:
+  - RAG评测（即将完结）: RAG评测（即将完结） 3a2e969f2bd580a0956fd409ea43af4b.md
+  - ✅为什么需要对RAG做评测？: RAG评测（即将完结）/✅为什么需要对RAG做评测？ 3a2e969f2bd580fca4e8d04e63e8dc21.md
+  - ✅RAG测评之RAG Triad: RAG评测（即将完结）/✅RAG测评之RAG Triad 3a2e969f2bd58092b30ee697b4b3bc95.md
+  - ✅RAG的核心评测指标有哪些？: RAG评测（即将完结）/✅RAG的核心评测指标有哪些？ 3a2e969f2bd580229da2d63a282e2219.md
+  - ✅LLM-as-a-Judge: RAG评测（即将完结）/✅LLM-as-a-Judge 3a2e969f2bd58089b520dfd9531503f8.md
+  - ✅主流RAG评测框架：RAGAS、TruLens、DeepEval、Phoenix: RAG评测（即将完结）/✅主流RAG评测框架：RAGAS、TruLens、DeepEval、Phoenix 3a2e969f2bd5801a8067e03a8a6b1f15.md
+  - ✅RAGAS框架初探&实现原理: RAG评测（即将完结）/✅RAGAS框架初探&实现原理 3a2e969f2bd580c5bfd6c85fb43987cf.md
+  - ✅RAGAS评测时，如何抑制模型幻觉导致的结果不稳定问题？: RAG评测（即将完结）/✅RAGAS评测时，如何抑制模型幻觉导致的结果不稳定问题？ 3a2e969f2bd580eab9e6ec097e4740c6.md
+  - ✅RAG的评测数据集该如何准备？: RAG评测（即将完结）/✅RAG的评测数据集该如何准备？ 3a2e969f2bd580bbae9ad787f062a641.md
+  - ✅怎样的评测集算是好的评测集？: RAG评测（即将完结）/✅怎样的评测集算是好的评测集？ 3a2e969f2bd580ac899ddd1d66789205.md
+  - ✅基于文档生成用于评测的数据集: RAG评测（即将完结）/✅基于文档生成用于评测的数据集 3a2e969f2bd5804c8105f52633f5e1cb.md
+  - ✅针对问题生成RAG系统的回答: RAG评测（即将完结）/✅针对问题生成RAG系统的回答 3a2e969f2bd58087a8cbcab1f605811f.md
+  - ✅如何获取know-engine的评测集: RAG评测（即将完结）/✅如何获取know-engine的评测集 3a2e969f2bd580039377f045a4e5481f.md
+  - 【持续更新】know-engine评测问题与优化（bad case）.md: RAG评测（即将完结）/【持续更新】know-engine评测问题与优化（bad_case）.md
+  - ✅评测脚本准备&开始运行评测: RAG评测（即将完结）/✅评测脚本准备&开始运行评测 3a2e969f2bd58019b96af334a5ed6272.md
+  - ✅RAGAS评测时，如何加速评测速度: RAG评测（即将完结）/✅RAGAS评测时，如何加速评测速度 3a2e969f2bd580d484c7f7eadafd6020.md
+  - 【持续更新】know-engine评测问题与优化（bad case）: RAG评测（即将完结）/【持续更新】know-engine评测问题与优化（bad case） 3a2e969f2bd58033bdd7c1a091c16319.md
+  - ✅解决mineru不支持多级标题解析的问题。: RAG评测（即将完结）/✅解决mineru不支持多级标题解析的问题。 3a2e969f2bd580a3b56ddb1b6a3e7663.md
+  - ✅解决中文分词不准确导致召回效果差的问题: RAG评测（即将完结）/✅解决中文分词不准确导致召回效果差的问题 3a2e969f2bd5807796c6fe0cd30c8f38.md
+  - ✅解决问题重写导致的召回不准问题: RAG评测（即将完结）/✅解决问题重写导致的召回不准问题 3a2e969f2bd58093889fdfd9162f0222.md
+  - ✅解决RRF融合乱序和结果重复的问题: RAG评测（即将完结）/✅解决RRF融合乱序和结果重复的问题 3a2e969f2bd580068bffcca632d2ca9a.md
+  - ✅解决引用信息补全导致参考资料乱序问题: RAG评测（即将完结）/✅解决引用信息补全导致参考资料乱序问题 3a2e969f2bd580bebd50c177381e2972.md
+  - ✅通过 minScore 解决召回准确率低的问题: RAG评测（即将完结）/✅通过 minScore 解决召回准确率低的问题 3a2e969f2bd5805a9b93d8e1f9c66ce5.md
+  - ✅通过优化系统提示词，提升答案正确性: RAG评测（即将完结）/✅通过优化系统提示词，提升答案正确性 3a2e969f2bd5808bb8c0e2d1d2fd828d.md
+  - ✅通过修改ground truth，解决召回率低和答案准确率低的问题: RAG评测（即将完结）/✅通过修改ground truth，解决召回率低和答案准确率低的问题 3a2e969f2bd5802a8f49f6cc791869cd.md
+  - ✅通过换模型解决忠诚度低的问题: RAG评测（即将完结）/✅通过换模型解决忠诚度低的问题 3a2e969f2bd5807ea20ee9365bf57c89.md
+  - ✅增加分层拒答能力，减少错误回答发生: RAG评测（即将完结）/✅增加分层拒答能力，减少错误回答发生 3a2e969f2bd580669b92f22f711b4d00.md
+  - MinerU_markdown_r7-product-manual-for-testset: RAG评测（即将完结）/✅如何获取know-engine的评测集/MinerU_markdown_r7-product-manual-for-testset.md
+  - MinerU_markdown_r7-product-manual-20250123_2028781865782407168.processed: RAG评测（即将完结）/✅解决mineru不支持多级标题解析的问题。/MinerU_markdown_r7-product-manual-20250123_2028781865782407168.processed.md
+- 大模型微调:
+  - 大模型微调: 大模型微调 3a2e969f2bd58018aad7df09575d73b1.md
+  - ✅大模型是怎么训练出来的？: 大模型微调/✅大模型是怎么训练出来的？ 3a2e969f2bd5802b8262e45f49825110.md
+  - ✅为什么需要大模型微调？: 大模型微调/✅为什么需要大模型微调？ 3a2e969f2bd580219c74d185c8655905.md
+  - ✅大模型微调的方法: 大模型微调/✅大模型微调的方法 3a2e969f2bd580ae81a7d3406748699b.md
+  - ✅训练服务器准备: 大模型微调/✅训练服务器准备 3a2e969f2bd580cebcaac0cdbf7e468f.md
+  - ✅训练框架选择: 大模型微调/✅训练框架选择 3a2e969f2bd5802d9d24eb57a559df63.md
+  - ✅训练环境配置&踩坑记录: 大模型微调/✅训练环境配置&踩坑记录 3a2e969f2bd580be9c73dcf6b9d5f279.md
+  - ✅数据集如何准备？: 大模型微调/✅数据集如何准备？ 3a2e969f2bd580f8a8bafa5a6681a5e8.md
+  - ✅启动模型训练（上）: 大模型微调/✅启动模型训练（上） 3a2e969f2bd580e6a639e6796020494a.md
+  - ✅启动模型训练（下）: 大模型微调/✅启动模型训练（下） 3a2e969f2bd58022a798fe3382daebd6.md
+  - ✅如何判断训练的好坏？: 大模型微调/✅如何判断训练的好坏？ 3a2e969f2bd580a4a26ddbc548fa617b.md
+  - ✅如何部署大模型服务？: 大模型微调/✅如何部署大模型服务？ 3a2e969f2bd58043ac42d1a59c25f27f.md
+  - ✅训练效果如何评测: 大模型微调/✅训练效果如何评测 3a2e969f2bd5805e944af6fe025204f6.md
+  - ✅评测我们的模型: 大模型微调/✅评测我们的模型 3a2e969f2bd580448a80c81d35ae4821.md
+- 面试专用（data-agent）:
+  - 面试专用（data-agent）: 面试专用（data-agent） 3c7e969f2bd58079a91ac91e75f67ceb.md
+  - ✅简历模板——社招: 面试专用（data-agent）/✅简历模板——社招 3c7e969f2bd58041ac33f7a1f85f2c3a.md
+  - ✅简历模板——校招: 面试专用（data-agent）/✅简历模板——校招 3c7e969f2bd5802eaaa4f0770b44490c.md
+- 面试专用（gogo-agent）:
+  - 面试专用（gogo-agent）: 面试专用（gogo-agent） 3c7e969f2bd5802793f3caed7bbc251d.md
+  - ✅项目三与其他业务结合案例: 面试专用（gogo-agent）/✅项目三与其他业务结合案例 3c7e969f2bd5807997b1ea2e74ac4cce.md
+  - ✅简历模板——社招: 面试专用（gogo-agent）/✅简历模板——社招 3c7e969f2bd5805fbbc4db29ae84ac8b.md
+  - ✅简历模板——校招——行程审核: 面试专用（gogo-agent）/✅简历模板——校招——行程审核 3c7e969f2bd580578030c7064b27437b.md
+- 项目实战3（gogo-agent）:
+  - 项目实战3（gogo-agent）: 项目实战3（gogo-agent） 3c7e969f2bd580aea4c1f7e0da78b0d0.md
+  - 已废弃方案: 项目实战3（gogo-agent）/已废弃方案 3c7e969f2bd580d5a701d6f0bd1c5e38.md
+  - ✅项目如何启动&快速开始: 项目实战3（gogo-agent）/✅项目如何启动&快速开始 3c7e969f2bd5809c9074f05d7b76bebf.md
+  - ✅项目功能介绍与演示: 项目实战3（gogo-agent）/✅项目功能介绍与演示 3c7e969f2bd5809a8a6fd8e2ff7c0c7a.md
+  - ✅项目整体架构与核心功能: 项目实战3（gogo-agent）/✅项目整体架构与核心功能 3c7e969f2bd580bea3cfcae5fd1d21fa.md
+  - ✅登录体系开发及介绍: 项目实战3（gogo-agent）/✅登录体系开发及介绍 3c7e969f2bd58040a608fe2ad51bde0a.md
+  - ✅会话与消息的持久化: 项目实战3（gogo-agent）/✅会话与消息的持久化 3c7e969f2bd580fc8191f30a90a48013.md
+  - ✅为什么要用多智能体架构？: 项目实战3（gogo-agent）/✅为什么要用多智能体架构？ 3c7e969f2bd580d195b0fd25df816dda.md
+  - ✅项目中有哪些智能体，各自职责是什么？: 项目实战3（gogo-agent）/✅项目中有哪些智能体，各自职责是什么？ 3c7e969f2bd580e88e16ce45b4e3d28d.md
+  - ✅什么是意图识别/问题改写，为什么要做？: 项目实战3（gogo-agent）/✅什么是意图识别 问题改写，为什么要做？ 3c7e969f2bd580ebacabc41a62b26cd5.md
+  - ✅为什么意图识别/问题改写不放在主智能体或者做成Skill？: 项目实战3（gogo-agent）/✅为什么意图识别 问题改写不放在主智能体或者做成Skill？ 3c7e969f2bd58070b86cd495f64d910b.md
+  - ✅为什么问题改写/意图识别不用ReAct Agent？: 项目实战3（gogo-agent）/✅为什么问题改写 意图识别不用ReAct Agent？ 3c7e969f2bd5806082a7ebc4d91c3941.md
+  - ✅通过问题改写融合多轮对话: 项目实战3（gogo-agent）/✅通过问题改写融合多轮对话 3c7e969f2bd58068aaddd031c8985610.md
+  - ✅基于规则+RAG+LLM构建三层意图识别: 项目实战3（gogo-agent）/✅基于规则+RAG+LLM构建三层意图识别 3c7e969f2bd58047a1afe6369ddef9c3.md
+  - ✅基于规则的L0/L1意图识别详解: 项目实战3（gogo-agent）/✅基于规则的L0 L1意图识别详解 3c7e969f2bd5807f9162d62cb8a27477.md
+  - ✅基于RAG的L2意图识别详解: 项目实战3（gogo-agent）/✅基于RAG的L2意图识别详解 3c7e969f2bd580b3a382c3f41beecd72.md
+  - ✅L1/L2意图识别针对多意图的支持: 项目实战3（gogo-agent）/✅L1 L2意图识别针对多意图的支持 3c7e969f2bd580f3a94fe78c17f1389d.md
+  - ✅单次对话多意图识别与执行: 项目实战3（gogo-agent）/✅单次对话多意图识别与执行 3c7e969f2bd5808a9b18d7e5f69a7bec.md
+  - ✅意图识别与问题改写的流水线编排: 项目实战3（gogo-agent）/✅意图识别与问题改写的流水线编排 3c7e969f2bd58026bc23c158eefeaa9f.md
+  - ✅引入L1/L2之后意图识别不准确问题修复: 项目实战3（gogo-agent）/✅引入L1 L2之后意图识别不准确问题修复 3c7e969f2bd58033a431fac7024157fb.md
+  - ✅用户意图很明确时，直接路由给子智能体还是主智能体？: 项目实战3（gogo-agent）/✅用户意图很明确时，直接路由给子智能体还是主智能体？ 3c7e969f2bd58029953ae27068100e9e.md
+  - ✅问题改写、意图识别、MasterAgent、SubAgent的执行顺序: 项目实战3（gogo-agent）/✅问题改写、意图识别、MasterAgent、SubAgent的执行顺序 3c7e969f2bd5801b8220ee6570ad1a4e.md
+  - ✅主智能体功能介绍与开发: 项目实战3（gogo-agent）/✅主智能体功能介绍与开发 3c7e969f2bd5803cb0f7c6dddfa841f5.md
+  - ✅用了哪几种模型，分别用在哪？: 项目实战3（gogo-agent）/✅用了哪几种模型，分别用在哪？ 3c7e969f2bd58016b3a7e986f4ab7fd2.md
+  - ✅我给 Agent 加了哪些关键配置: 项目实战3（gogo-agent）/✅我给 Agent 加了哪些关键配置 3c7e969f2bd580b68eaffb12668b5791.md
+  - ✅多智能体之间的上下文传递方式: 项目实战3（gogo-agent）/✅多智能体之间的上下文传递方式 3c7e969f2bd580ad89e8fa58b93d9b22.md
+  - ✅基于Reactor Context 实现多智能体之间的会话上下文传递: 项目实战3（gogo-agent）/✅基于Reactor Context 实现多智能体之间的会话上下文传递 3c7e969f2bd580e3b972dba0623f455c.md
+  - ✅行程管理智能体的功能介绍及开发: 项目实战3（gogo-agent）/✅行程管理智能体的功能介绍及开发 3c7e969f2bd58036bc27cd5acb3a6c58.md
+  - ✅行程管理相关业务数据模型: 项目实战3（gogo-agent）/✅行程管理相关业务数据模型 3c7e969f2bd580698aafd594ac15a702.md
+  - ✅快速路由到上次执行的子智能体: 项目实战3（gogo-agent）/✅快速路由到上次执行的子智能体 3c7e969f2bd5805caf4ac4dfa51429af.md
+  - ✅如果定义一个好的工具: 项目实战3（gogo-agent）/✅如果定义一个好的工具 3c7e969f2bd580c4ae22e7b4886ce662.md
+  - ✅差旅单管理工具定义及开发: 项目实战3（gogo-agent）/✅差旅单管理工具定义及开发 3c7e969f2bd5804192b3c2d486aa96e5.md
+  - ✅行程冲突检测工具定义及开发: 项目实战3（gogo-agent）/✅行程冲突检测工具定义及开发 3c7e969f2bd580b99859d8520443bddd.md
+  - ✅如何避免模型幻觉导致用户id传错？: 项目实战3（gogo-agent）/✅如何避免模型幻觉导致用户id传错？ 3c7e969f2bd580d9ba22dfb3b061cc52.md
+  - ✅多智能体上下文参数传递遇到的坑: 项目实战3（gogo-agent）/✅多智能体上下文参数传递遇到的坑 3c7e969f2bd580aea313c97f267ce277.md
+  - ✅用户联系信息工具定义及开发: 项目实战3（gogo-agent）/✅用户联系信息工具定义及开发 3c7e969f2bd5809eb238fe0f1cfc1aeb.md
+  - ✅使用缓存减少工具重复调用: 项目实战3（gogo-agent）/✅使用缓存减少工具重复调用 3c7e969f2bd5801a9aa3df5333ffcabf.md
+  - ✅预订管理工具定义及开发: 项目实战3（gogo-agent）/✅预订管理工具定义及开发 3c7e969f2bd5802994dac0d294f6089f.md
+  - ✅行程审批及管理功能介绍及开发: 项目实战3（gogo-agent）/✅行程审批及管理功能介绍及开发 3c7e969f2bd580488b71ef8dac6444ea.md
+  - ✅为什么行程方案设计不用Skill要用工具？: 项目实战3（gogo-agent）/✅为什么行程方案设计不用Skill要用工具？ 3c7e969f2bd580859a01e6a0c663139b.md
+  - ✅行程方案设计工具设计细节: 项目实战3（gogo-agent）/✅行程方案设计工具设计细节 3c7e969f2bd58056aafbdb29e87e9004.md
+  - ✅价格和时间的分数归一化和加权分计算: 项目实战3（gogo-agent）/✅价格和时间的分数归一化和加权分计算 3c7e969f2bd5801aa033d2f33abfc981.md
+  - ✅搜索结果自动捕获与持久化: 项目实战3（gogo-agent）/✅搜索结果自动捕获与持久化 3c7e969f2bd580d98812cc2b25b37528.md
+  - ✅行程方案设计工具重构与优化: 项目实战3（gogo-agent）/✅行程方案设计工具重构与优化 3c7e969f2bd58079a152eddf408a0789.md
+  - ✅差旅政策工具定义及开发: 项目实战3（gogo-agent）/✅差旅政策工具定义及开发 3c7e969f2bd5809fa3a3daa8d6c2f055.md
+  - ✅行程规划的前置拦截: 项目实战3（gogo-agent）/✅行程规划的前置拦截 3c7e969f2bd580a481f2e4d258307241.md
+  - ✅出差目的地实时联网查询工具定义及开发: 项目实战3（gogo-agent）/✅出差目的地实时联网查询工具定义及开发 3c7e969f2bd5808f806dff8d7c87b482.md
+  - ✅天气查询工具/MCP的接入: 项目实战3（gogo-agent）/✅天气查询工具 MCP的接入 3c7e969f2bd5806abcfcc5a31240b50e.md
+  - ✅市面上可用的旅行相关skill/mcp工具对比: 项目实战3（gogo-agent）/✅市面上可用的旅行相关skill mcp工具对比 3c7e969f2bd58024b7b1dca90f45aaf9.md
+  - ✅途牛 Skill介绍及接入: 项目实战3（gogo-agent）/✅途牛 Skill介绍及接入 3c7e969f2bd580d192c9e1eafbeefccc.md
+  - ✅航班管家Skill介绍及接入: 项目实战3（gogo-agent）/✅航班管家Skill介绍及接入 3c7e969f2bd580328d2ec49a56fd4f11.md
+  - ✅Rolling Go Skill介绍及接入: 项目实战3（gogo-agent）/✅Rolling Go Skill介绍及接入 3c7e969f2bd580f483abc14571a400e5.md
+  - ✅Agent中如何实现第三方鉴权？: 项目实战3（gogo-agent）/✅Agent中如何实现第三方鉴权？ 3c7e969f2bd5809f9d20d65ac2e1d7cc.md
+  - ✅基于Token 直接配置方式做鉴权: 项目实战3（gogo-agent）/✅基于Token 直接配置方式做鉴权 3c7e969f2bd5805da612c42d55af456d.md
+  - ✅基于OAuth PKCE + 本地回调做鉴权: 项目实战3（gogo-agent）/✅基于OAuth PKCE + 本地回调做鉴权 3c7e969f2bd580f9b436e0c92aef264a.md
+  - ✅改造外部Skill使其具备生产环境可用性: 项目实战3（gogo-agent）/✅改造外部Skill使其具备生产环境可用性 3c7e969f2bd580028bb0cbe18eb7b263.md
+  - ✅如何实现API KEY的动态管理与加密、脱敏: 项目实战3（gogo-agent）/✅如何实现API KEY的动态管理与加密、脱敏 3c7e969f2bd580228c27f82071ccda05.md
+  - ✅PlanAgent不把完整方案展示给用户问题修复: 项目实战3（gogo-agent）/✅PlanAgent不把完整方案展示给用户问题修复 3c7e969f2bd5804fa748eb2a39582e39.md
+  - ✅为什么行程审核不用Skill？: 项目实战3（gogo-agent）/✅为什么行程审核不用Skill？ 3c7e969f2bd58044bca7f01ad58aff5a.md
+  - ✅方案审核为什么要做成工具而不是单独的子智能体: 项目实战3（gogo-agent）/✅方案审核为什么要做成工具而不是单独的子智能体 3c7e969f2bd5808cb4d9df74c50d7921.md
+  - ✅多维行程审核架构的方案设计: 项目实战3（gogo-agent）/✅多维行程审核架构的方案设计 3c7e969f2bd580c6bd74ee865cec1535.md
+  - ✅ReviewAgent如何获取到PlanAgent的规划结果？: 项目实战3（gogo-agent）/✅ReviewAgent如何获取到PlanAgent的规划结果？ 3c7e969f2bd58029b0d0c803aee99c8a.md
+  - ✅审核建议给出后如何优化给出新方案？: 项目实战3（gogo-agent）/✅审核建议给出后如何优化给出新方案？ 3c7e969f2bd5802f9222d6a296132b2e.md
+  - ✅为什么单独搞一个BookingAgent？: 项目实战3（gogo-agent）/✅为什么单独搞一个BookingAgent？ 3c7e969f2bd580339a19c74b79995776.md
+  - ✅行程预订智能体的功能介绍及开发: 项目实战3（gogo-agent）/✅行程预订智能体的功能介绍及开发 3c7e969f2bd5800c9e65c58f0f0e518f.md
+  - ✅预定时，为什么下单用skill，取消用工具？: 项目实战3（gogo-agent）/✅预定时，为什么下单用skill，取消用工具？ 3c7e969f2bd580da8e98c45dccc570f0.md
+  - ✅行程预定相关业务数据模型: 项目实战3（gogo-agent）/✅行程预定相关业务数据模型 3c7e969f2bd580ca9ee1ed0407c0f5ab.md
+  - ✅什么时候用Skill，什么时候用SubAgent: 项目实战3（gogo-agent）/✅什么时候用Skill，什么时候用SubAgent 3c7e969f2bd580c286a5d8feca23089b.md
+  - ✅信息查询Agent的功能介绍与开发: 项目实战3（gogo-agent）/✅信息查询Agent的功能介绍与开发 3c7e969f2bd58026b706c48f31cb5383.md
+  - ✅差旅政策的双通道支持: 项目实战3（gogo-agent）/✅差旅政策的双通道支持 3c7e969f2bd580ffb592feb2be4fa30f.md
+  - ✅差旅政策知识库定义及开发: 项目实战3（gogo-agent）/✅差旅政策知识库定义及开发 3c7e969f2bd580af8199f15ba1b7451f.md
+  - ✅签证MCP的接入: 项目实战3（gogo-agent）/✅签证MCP的接入 3c7e969f2bd580debfa0d6b51f3ecddc.md
+  - ✅景点RAG&差旅指南RAG的接入: 项目实战3（gogo-agent）/✅景点RAG&差旅指南RAG的接入 3c7e969f2bd5808594b8fa409da8d301.md
+  - ✅各个Agent配置对比一览: 项目实战3（gogo-agent）/✅各个Agent配置对比一览 3c7e969f2bd580db91d3dbc15ebea344.md
+  - ✅工具并行执行&失败重试: 项目实战3（gogo-agent）/✅工具并行执行&失败重试 3c7e969f2bd580ec9d9df22fcd2e4a6f.md
+  - ✅引入工具级熔断机制避免重复失败: 项目实战3（gogo-agent）/✅引入工具级熔断机制避免重复失败 3c7e969f2bd5803388b9e55080bcd067.md
+  - ✅提示词工程——注意力引导: 项目实战3（gogo-agent）/✅提示词工程——注意力引导 3c7e969f2bd5806bb63dc682c8fa6a22.md
+  - ✅提示词工程——要不要在prompt中写清楚工具该怎么用？: 项目实战3（gogo-agent）/✅提示词工程——要不要在prompt中写清楚工具该怎么用？ 3c7e969f2bd580018747c50e9aebed37.md
+  - ✅提示词工程——角色与人格设定: 项目实战3（gogo-agent）/✅提示词工程——角色与人格设定 3c7e969f2bd580aa9160d2f4bb5ce35e.md
+  - ✅提示词工程——结构化输出约束: 项目实战3（gogo-agent）/✅提示词工程——结构化输出约束 3c7e969f2bd580cc9e6cfe5d2026703a.md
+  - ✅提示词工程——Few Shot: 项目实战3（gogo-agent）/✅提示词工程——Few Shot 3c7e969f2bd580339b9df06500815ca4.md
+  - ✅提示词工程——Step-back Prompting: 项目实战3（gogo-agent）/✅提示词工程——Step-back Prompting 3c7e969f2bd58074be0acadc8d227f01.md
+  - ✅提示词工程——Reflexion: 项目实战3（gogo-agent）/✅提示词工程——Reflexion 3c7e969f2bd580348ab5dac99654d92a.md
+  - ✅提示词工程——决策表 / 路由表: 项目实战3（gogo-agent）/✅提示词工程——决策表 路由表 3c7e969f2bd5800ea7cee4318a20b6e2.md
+  - ✅提示词工程——动态变量注入: 项目实战3（gogo-agent）/✅提示词工程——动态变量注入 3c7e969f2bd580e8a230f02d9e6c766b.md
+  - ✅提示词工程——职责边界与拒绝策略: 项目实战3（gogo-agent）/✅提示词工程——职责边界与拒绝策略 3c7e969f2bd58044a3bdfc3636ac6f17.md
+  - ✅上下文工程——记忆自动压缩: 项目实战3（gogo-agent）/✅上下文工程——记忆自动压缩 3c7e969f2bd580c3a28cd7d38cc37b52.md
+  - ✅上下文工程——如何对第三方Skill瘦身: 项目实战3（gogo-agent）/✅上下文工程——如何对第三方Skill瘦身 3c7e969f2bd580c18b91fb7789e0601f.md
+  - ✅上下文工程——工具返回内容裁剪: 项目实战3（gogo-agent）/✅上下文工程——工具返回内容裁剪 3c7e969f2bd580fd927de321bdf5fac3.md
+  - ✅上下文工程——优化系统提示词利用KV缓存: 项目实战3（gogo-agent）/✅上下文工程——优化系统提示词利用KV缓存 3c7e969f2bd580328736f6f01f65801a.md
+  - ✅上下文工程——上下文缓存: 项目实战3（gogo-agent）/✅上下文工程——上下文缓存 3c7e969f2bd5801e9890e0570d8203b1.md
+  - ✅上下文工程——利用中间文件减少token消耗: 项目实战3（gogo-agent）/✅上下文工程——利用中间文件减少token消耗 3c7e969f2bd580478518fd8b25062c83.md
+  - ✅上下文工程——Skill正文折叠: 项目实战3（gogo-agent）/✅上下文工程——Skill正文折叠 3c7e969f2bd58000adc0e4306215db20.md
+  - ✅上下文工程——工具返回用摘要代替完整内容: 项目实战3（gogo-agent）/✅上下文工程——工具返回用摘要代替完整内容 3c7e969f2bd580828136ef1f277ac6fb.md
+  - ✅上下文工程——长期记忆: 项目实战3（gogo-agent）/✅上下文工程——长期记忆 3c7e969f2bd580afb95dcc67a100aa05.md
+  - ✅Harness工程——行程规划的执行闭环: 项目实战3（gogo-agent）/✅Harness工程——行程规划的执行闭环 3c7e969f2bd5809bbf9dea689d695e15.md
+  - ✅Harness工程——分层记忆体系: 项目实战3（gogo-agent）/✅Harness工程——分层记忆体系 3c7e969f2bd580798c66cd4872301515.md
+  - ✅Harness工程——命令执行的安全护栏: 项目实战3（gogo-agent）/✅Harness工程——命令执行的安全护栏 3c7e969f2bd5804e9b14ccb269388f30.md
+  - Harness工程——沙箱: 项目实战3（gogo-agent）/Harness工程——沙箱 3c7e969f2bd5809eb040cdcfdc0c0b6c.md
+  - Harness工程——可观测性: 项目实战3（gogo-agent）/Harness工程——可观测性 3c7e969f2bd58071bc03d1fd13994a23.md
+  - ✅隐私保护——全链路敏感信息脱敏: 项目实战3（gogo-agent）/✅隐私保护——全链路敏感信息脱敏 3c7e969f2bd5806fbf9ed69b6f72ccf3.md
+  - ✅Human-in-the-Loop — Agent 与用户的结构化交互: 项目实战3（gogo-agent）/✅Human-in-the-Loop — Agent 与用户的结构化交互 3c7e969f2bd580d4adf3f79b38b9a6bb.md
+  - ✅接入RAG 知识库，让 Agent 拥有领域知识: 项目实战3（gogo-agent）/✅接入RAG 知识库，让 Agent 拥有领域知识 3c7e969f2bd58068be2dd9e0fa88d617.md
+  - ✅外部能力集成 — MCP 与 Skill: 项目实战3（gogo-agent）/✅外部能力集成 — MCP 与 Skill 3c7e969f2bd5807eb05dcb73bb59eb4d.md
+  - ✅集群架构下的Agent打断与恢复: 项目实战3（gogo-agent）/✅集群架构下的Agent打断与恢复 3c7e969f2bd580c2b493dd7ff934a08f.md
+  - ✅意图识别/问题改写的打断支持: 项目实战3（gogo-agent）/✅意图识别 问题改写的打断支持 413e969f2bd5807aaabbd30a5008d86e.md
+  - 实时通信 — SSE 流式推送架构: 项目实战3（gogo-agent）/实时通信 — SSE 流式推送架构 3c7e969f2bd5804cbb1bff108988e25f.md
+  - 引入A2A实现跨域Agent通信: 项目实战3（gogo-agent）/引入A2A实现跨域Agent通信 3c7e969f2bd580279efdd78ccb94cc7f.md
+  - 会话管理与集群部署 — 生产级Agent 系统: 项目实战3（gogo-agent）/会话管理与集群部署 — 生产级Agent 系统 3c7e969f2bd580bebdbbd552863be0e7.md
+  - ✅为什么不用AgentScope-Java中的SequentialPipeline？: 项目实战3（gogo-agent）/✅意图识别与问题改写的流水线编排/✅为什么不用AgentScope-Java中的SequentialPipeline？ 3c7e969f2bd58016ab6fd9a951a9ad2b.md
+  - ✅为什么要关闭模型的深度思考？: 项目实战3（gogo-agent）/✅用了哪几种模型，分别用在哪？/✅为什么要关闭模型的深度思考？ 3c7e969f2bd580f3b128fe6fc541149c.md
+  - ✅什么是废弃方案？还用看吗？: 项目实战3（gogo-agent）/已废弃方案/✅什么是废弃方案？还用看吗？ 413e969f2bd58008a405f07a131595d9.md
+  - ✅使用TTL实现多智能体之间的上下文传递（已废弃）: 项目实战3（gogo-agent）/已废弃方案/✅使用TTL实现多智能体之间的上下文传递（已废弃） 413e969f2bd580e29102cdc2d2d1f6df.md
+  - ✅用户意图很明确时，直接路由给子智能体还是主智能体？（已废弃）: 项目实战3（gogo-agent）/已废弃方案/✅用户意图很明确时，直接路由给子智能体还是主智能体？（已废弃） 413e969f2bd580de8191f3e157424a74.md
+  - ✅行程审核智能体的功能介绍及开发（废弃）: 项目实战3（gogo-agent）/已废弃方案/✅行程审核智能体的功能介绍及开发（废弃） 413e969f2bd58049b148d0967dddb605.md
+  - ✅行程方案最终审核工具定义及开发(废弃）: 项目实战3（gogo-agent）/已废弃方案/✅行程方案最终审核工具定义及开发(废弃） 413e969f2bd58022803fe14180bd7380.md
+  - ✅通过问题改写融合多轮对话（已废弃）: 项目实战3（gogo-agent）/已废弃方案/✅通过问题改写融合多轮对话（已废弃） 413e969f2bd580919d98dbe1f2edbcd1.md
+  - ✅非ReActAgent如何做Session持久化（已废弃）: 项目实战3（gogo-agent）/已废弃方案/✅非ReActAgent如何做Session持久化（已废弃） 413e969f2bd58071a05ac8745c464298.md
+- 项目实战4（dodo-agentx/data-agent）:
+  - 项目实战4（dodo-agentx/data-agent）: 项目实战4（dodo-agentx data-agent） 3a2e969f2bd580908ad3e26467cdafe5.md
+  - ✅整体功能演示: 项目实战4（dodo-agentx data-agent）/✅整体功能演示 3a2e969f2bd580d1afefc4a8f8ddaf43.md
+  - ✅spring-ai-agentx: 项目实战4（dodo-agentx data-agent）/✅spring-ai-agentx 3a2e969f2bd580bca909cc80b5608f8d.md
+  - ✅项目结构与安装部署: 项目实战4（dodo-agentx data-agent）/✅项目结构与安装部署 3a2e969f2bd58016ab9dc6adfbe77bda.md
+  - ✅文件与联网搜索的重构: 项目实战4（dodo-agentx data-agent）/✅文件与联网搜索的重构 3a2e969f2bd58028920ff930e626cc6e.md
+  - ✅Skills管理（单机版）: 项目实战4（dodo-agentx data-agent）/✅Skills管理（单机版） 3a2e969f2bd580aba36fd6fc0afa9aa1.md
+  - ✅data-agent 整体流程: 项目实战4（dodo-agentx data-agent）/✅data-agent 整体流程 3a2e969f2bd580d1ad70dbb5c2e225b6.md
+  - ✅什么是M-Schema？: 项目实战4（dodo-agentx data-agent）/✅什么是M-Schema？ 3a2e969f2bd5806d8311f7e970b0db23.md
+  - ✅M-Schema的Java实现: 项目实战4（dodo-agentx data-agent）/✅M-Schema的Java实现 3a2e969f2bd58077a523dfcc9e7cd6ce.md
+  - ✅Yaml Schema方式: 项目实战4（dodo-agentx data-agent）/✅Yaml Schema方式 3a2e969f2bd58058bc93cd2048ad7727.md
+  - ✅Schema 工具的封装: 项目实战4（dodo-agentx data-agent）/✅Schema 工具的封装 3a2e969f2bd5804e8dddd76ca2a6c0b2.md
+  - ✅业务消歧怎么做？: 项目实战4（dodo-agentx data-agent）/✅业务消歧怎么做？ 3a2e969f2bd580e7a81dcd84117c827f.md
+  - ✅SQL安全校验: 项目实战4（dodo-agentx data-agent）/✅SQL安全校验 3c7e969f2bd58068a70dd042036d4000.md
+  - ✅执行SQL的完整流程: 项目实战4（dodo-agentx data-agent）/✅执行SQL的完整流程 3c7e969f2bd580dc8769e764184f4145.md
+  - ✅权限模型的改造: 项目实战4（dodo-agentx data-agent）/✅权限模型的改造 3c7e969f2bd5808c91a7e0b558d8063f.md
+  - ✅如何计算数据权限？: 项目实战4（dodo-agentx data-agent）/✅如何计算数据权限？ 3c7e969f2bd5806db211fc50efa8a7b7.md
+  - ✅如何改写数据权限？: 项目实战4（dodo-agentx data-agent）/✅如何改写数据权限？ 3c7e969f2bd58015aa9cd556ea0a1bd9.md
+  - ✅敏感字段如何脱敏: 项目实战4（dodo-agentx data-agent）/✅敏感字段如何脱敏 3c7e969f2bd580ccbca4d775b1129139.md
+  - ✅复杂计算与图表生成: 项目实战4（dodo-agentx data-agent）/✅复杂计算与图表生成 3c7e969f2bd580f7ae8cf213b21f4a2a.md
+  - ✅如何实现动态工具参数？: 项目实战4（dodo-agentx data-agent）/✅如何实现动态工具参数？ 3c7e969f2bd58067a6cad3ce07e9c4a6.md
+  - ✅如何按需披露工具？: 项目实战4（dodo-agentx data-agent）/✅如何按需披露工具？ 3c7e969f2bd5807e9fcbd7b4fc3e5492.md
+  - ✅如何让智能体自主规划: 项目实战4（dodo-agentx data-agent）/✅如何让智能体自主规划 3c7e969f2bd580f48acad83712b673e0.md
+  - ✅如何实现流式断点续传？: 项目实战4（dodo-agentx data-agent）/✅如何实现流式断点续传？ 413e969f2bd580dcbb10d956c7a2c18c.md
+  - ✅中断与恢复：如何安全地中断？: 项目实战4（dodo-agentx data-agent）/✅中断与恢复：如何安全地中断？ 413e969f2bd580a8a71fd57944e2eff0.md
+  - ✅中断与恢复：从断点恢复执行: 项目实战4（dodo-agentx data-agent）/✅中断与恢复：从断点恢复执行 413e969f2bd5808da74bcc66f7524401.md
+  - ✅中断与恢复：中断功能源码分析: 项目实战4（dodo-agentx data-agent）/✅中断与恢复：中断功能源码分析 413e969f2bd580199653e115e8096411.md
+  - ✅中断与恢复：恢复功能源码分析: 项目实战4（dodo-agentx data-agent）/✅中断与恢复：恢复功能源码分析 413e969f2bd580b3a58cecf1da15f3d6.md
+  - ✅多节点部署改造：中断与会话并发: 项目实战4（dodo-agentx data-agent）/✅多节点部署改造：中断与会话并发 413e969f2bd5808a89c2d762e66b4bb4.md
+  - ✅多节点部署改造：Skills管理: 项目实战4（dodo-agentx data-agent）/✅多节点部署改造：Skills管理 413e969f2bd5805a8823f5e9d42c91d8.md
+  - ✅多节点部署改造：流式断点续传: 项目实战4（dodo-agentx data-agent）/✅多节点部署改造：流式断点续传 413e969f2bd580e7bcf0e240a03b86df.md
+  - ✅BIRD评测：DataAgent如何做公开数据评测？: 项目实战4（dodo-agentx data-agent）/✅BIRD评测：DataAgent如何做公开数据评测？ 3c7e969f2bd580269b65cb9729e0cb6d.md
+  - ✅BIRD评测：如何改造我们的DataAgent？: 项目实战4（dodo-agentx data-agent）/✅BIRD评测：如何改造我们的DataAgent？ 3c7e969f2bd580f1b6a1cf11e6760af4.md
+  - ✅BIRD评测：评测数据的Schema改造: 项目实战4（dodo-agentx data-agent）/✅BIRD评测：评测数据的Schema改造 3c7e969f2bd58019b081df66178314f1.md
+  - ✅BIRD评测：执行验证工具: 项目实战4（dodo-agentx data-agent）/✅BIRD评测：执行验证工具 3c7e969f2bd5801abea3d3affe7bed4e.md
+  - ✅BIRD评测：如何跑一次完整的评测？: 项目实战4（dodo-agentx data-agent）/✅BIRD评测：如何跑一次完整的评测？ 3c7e969f2bd5807a8e82fc1e9af868b0.md
+  - ✅BIRD评测：如何和BaseLine进行对比？: 项目实战4（dodo-agentx data-agent）/✅BIRD评测：如何和BaseLine进行对比？ 3c7e969f2bd580418e58e1e175a87bd5.md
+  - ✅Agent评测：Agent 评测为什么这么难？: 项目实战4（dodo-agentx data-agent）/✅Agent评测：Agent 评测为什么这么难？ 3c7e969f2bd580a4a3e9c28bb311abba.md
+  - ✅Agent评测：如何构建评测体系（Agent执行）: 项目实战4（dodo-agentx data-agent）/✅Agent评测：如何构建评测体系（Agent执行） 3c7e969f2bd580f1b466c7a21d8e1994.md
+  - ✅Agent评测：如何构建评测体系（怎么评判）: 项目实战4（dodo-agentx data-agent）/✅Agent评测：如何构建评测体系（怎么评判） 3c7e969f2bd580a69226eaa68a2e81c7.md
+  - ✅Agent评测：如何构建评测体系（问题定位）: 项目实战4（dodo-agentx data-agent）/✅Agent评测：如何构建评测体系（问题定位） 3c7e969f2bd580cf9a0ac6305f4f2bed.md
+  - 中断恢复怎么实现: 项目实战4（dodo-agentx data-agent）/中断恢复怎么实现 3c7e969f2bd580cc90c7fe27861ce102.md
+  - 多节点部署改造: 项目实战4（dodo-agentx data-agent）/多节点部署改造 3c7e969f2bd580df8512df2acdf278c9.md
+  - 无标题: 项目实战4（dodo-agentx data-agent）/无标题 413e969f2bd58074bd9bde4389563bf2.md
+- 项目实战5（更新中）:
+  - 项目实战5（更新中）: 项目实战5（更新中） 413e969f2bd580ee93c7c84b5c6b9c97.md
+  - ✅项目介绍: 项目实战5（更新中）/✅项目介绍 413e969f2bd580948b52f6a9841c5742.md
+  - ✅快速启动与使用: 项目实战5（更新中）/✅快速启动与使用 413e969f2bd5807eb977e53978392498.md
+  - ✅哪些交给模型，哪些必须确定: 项目实战5（更新中）/✅哪些交给模型，哪些必须确定 413e969f2bd58036b6fde91744263325.md
+  - ✅Graph流程编排: 项目实战5（更新中）/✅Graph流程编排 413e969f2bd5806f9aafea32e3d23726.md
+  - ✅使用State在Graph中传递上下文: 项目实战5（更新中）/✅使用State在Graph中传递上下文 413e969f2bd580cabaaccc4fb1538bcc.md
+  - ✅使用Checkpointer实现Graph暂停恢复: 项目实战5（更新中）/✅使用Checkpointer实现Graph暂停恢复 413e969f2bd580aea956ec4766272021.md
+  - ✅在Python中使用Redis分布式锁: 项目实战5（更新中）/✅在Python中使用Redis分布式锁 413e969f2bd58034985ae36c74e0f9a0.md
+  - 报销核心单据: 项目实战5（更新中）/报销核心单据 413e969f2bd580f98298cd496db30d1b.md
+  - ✅发票进入系统后的完整生命周期: 项目实战5（更新中）/✅发票进入系统后的完整生命周期 413e969f2bd580aca0e9ed762553a65a.md
+  - ✅多模态票据抽取: 项目实战5（更新中）/✅多模态票据抽取 413e969f2bd580deb212f74ec155a198.md
+  - ✅票据提取的双路并行与交叉校验: 项目实战5（更新中）/✅票据提取的双路并行与交叉校验 413e969f2bd580149fe5db020f4c580b.md
+  - ✅接入外部服务做OCR&发票验真: 项目实战5（更新中）/✅接入外部服务做OCR&发票验真 413e969f2bd580d3a86fc2c4b110897b.md
+  - ✅使用LLM做兜底费用归类: 项目实战5（更新中）/✅使用LLM做兜底费用归类 413e969f2bd58047b363cfbb20383041.md
+  - ✅分层报销合规校验设计: 项目实战5（更新中）/✅分层报销合规校验设计 413e969f2bd580b192d7e2c75b39b3d6.md
+  - ✅使用HILP做人工确认: 项目实战5（更新中）/✅使用HILP做人工确认 413e969f2bd5807ebe30fe412c23511e.md
+  - 缓存: 项目实战5（更新中）/缓存 413e969f2bd58072aa27cba8fa0e6b81.md
+  - A2A Client开发: 项目实战5（更新中）/A2A Client开发 413e969f2bd5805da494c773d4cbed28.md
+  - 智能差旅A2A连通: 项目实战5（更新中）/智能差旅A2A连通 413e969f2bd580e5907cc4794a86607b.md
